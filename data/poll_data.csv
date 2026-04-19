@@ -1,0 +1,2001 @@
+respondent_id,region,age_group,date,question,option_selected
+1,North,36-50,2024-01-01 00:00:00,What matters most?,Product A
+2,South,50+,2024-01-01 01:00:00,What matters most?,Brand
+3,East,26-35,2024-01-01 02:00:00,What matters most?,Product A
+4,North,50+,2024-01-01 03:00:00,What matters most?,Product C
+5,North,50+,2024-01-01 04:00:00,What matters most?,Quality
+6,South,36-50,2024-01-01 05:00:00,What matters most?,Product C
+7,East,50+,2024-01-01 06:00:00,What matters most?,Quality
+8,East,36-50,2024-01-01 07:00:00,What matters most?,Price
+9,North,18-25,2024-01-01 08:00:00,What matters most?,Quality
+10,West,18-25,2024-01-01 09:00:00,What matters most?,Quality
+11,North,36-50,2024-01-01 10:00:00,What matters most?,Product A
+12,North,18-25,2024-01-01 11:00:00,What matters most?,Quality
+13,North,26-35,2024-01-01 12:00:00,What matters most?,Product B
+14,North,50+,2024-01-01 13:00:00,What matters most?,Product A
+15,South,26-35,2024-01-01 14:00:00,What matters most?,Brand
+16,East,50+,2024-01-01 15:00:00,What matters most?,Product A
+17,South,18-25,2024-01-01 16:00:00,What matters most?,Product A
+18,South,26-35,2024-01-01 17:00:00,What matters most?,Quality
+19,South,18-25,2024-01-01 18:00:00,What matters most?,Quality
+20,North,50+,2024-01-01 19:00:00,What matters most?,Price
+21,West,36-50,2024-01-01 20:00:00,What matters most?,Product B
+22,East,36-50,2024-01-01 21:00:00,What matters most?,Product A
+23,West,26-35,2024-01-01 22:00:00,What matters most?,Quality
+24,South,18-25,2024-01-01 23:00:00,What matters most?,Product A
+25,South,18-25,2024-01-02 00:00:00,What matters most?,Product A
+26,West,26-35,2024-01-02 01:00:00,What matters most?,Product C
+27,West,36-50,2024-01-02 02:00:00,What matters most?,Quality
+28,West,50+,2024-01-02 03:00:00,What matters most?,Brand
+29,South,26-35,2024-01-02 04:00:00,What matters most?,Product A
+30,South,50+,2024-01-02 05:00:00,What matters most?,Product B
+31,East,36-50,2024-01-02 06:00:00,What matters most?,Quality
+32,East,18-25,2024-01-02 07:00:00,What matters most?,Brand
+33,South,36-50,2024-01-02 08:00:00,What matters most?,Product A
+34,West,26-35,2024-01-02 09:00:00,What matters most?,Product C
+35,West,18-25,2024-01-02 10:00:00,What matters most?,Brand
+36,East,26-35,2024-01-02 11:00:00,What matters most?,Product B
+37,South,26-35,2024-01-02 12:00:00,What matters most?,Quality
+38,East,36-50,2024-01-02 13:00:00,What matters most?,Product B
+39,East,26-35,2024-01-02 14:00:00,What matters most?,Quality
+40,North,36-50,2024-01-02 15:00:00,What matters most?,Product B
+41,North,18-25,2024-01-02 16:00:00,What matters most?,Quality
+42,North,36-50,2024-01-02 17:00:00,What matters most?,Quality
+43,West,18-25,2024-01-02 18:00:00,What matters most?,Product A
+44,South,36-50,2024-01-02 19:00:00,What matters most?,Price
+45,South,50+,2024-01-02 20:00:00,What matters most?,Brand
+46,South,50+,2024-01-02 21:00:00,What matters most?,Brand
+47,South,26-35,2024-01-02 22:00:00,What matters most?,Price
+48,North,36-50,2024-01-02 23:00:00,What matters most?,Product B
+49,West,36-50,2024-01-03 00:00:00,What matters most?,Product A
+50,West,18-25,2024-01-03 01:00:00,What matters most?,Brand
+51,North,26-35,2024-01-03 02:00:00,What matters most?,Product B
+52,West,36-50,2024-01-03 03:00:00,What matters most?,Price
+53,North,26-35,2024-01-03 04:00:00,What matters most?,Price
+54,South,50+,2024-01-03 05:00:00,What matters most?,Quality
+55,North,36-50,2024-01-03 06:00:00,What matters most?,Product B
+56,South,36-50,2024-01-03 07:00:00,What matters most?,Product A
+57,South,26-35,2024-01-03 08:00:00,What matters most?,Quality
+58,East,36-50,2024-01-03 09:00:00,What matters most?,Price
+59,North,26-35,2024-01-03 10:00:00,What matters most?,Product C
+60,East,36-50,2024-01-03 11:00:00,What matters most?,Price
+61,North,18-25,2024-01-03 12:00:00,What matters most?,Quality
+62,North,26-35,2024-01-03 13:00:00,What matters most?,Product B
+63,East,36-50,2024-01-03 14:00:00,What matters most?,Product B
+64,East,50+,2024-01-03 15:00:00,What matters most?,Quality
+65,North,36-50,2024-01-03 16:00:00,What matters most?,Product A
+66,West,50+,2024-01-03 17:00:00,What matters most?,Quality
+67,South,50+,2024-01-03 18:00:00,What matters most?,Brand
+68,East,18-25,2024-01-03 19:00:00,What matters most?,Brand
+69,South,26-35,2024-01-03 20:00:00,What matters most?,Product C
+70,West,36-50,2024-01-03 21:00:00,What matters most?,Price
+71,West,18-25,2024-01-03 22:00:00,What matters most?,Brand
+72,West,36-50,2024-01-03 23:00:00,What matters most?,Quality
+73,East,50+,2024-01-04 00:00:00,What matters most?,Product C
+74,West,26-35,2024-01-04 01:00:00,What matters most?,Product C
+75,East,36-50,2024-01-04 02:00:00,What matters most?,Product C
+76,West,36-50,2024-01-04 03:00:00,What matters most?,Quality
+77,South,50+,2024-01-04 04:00:00,What matters most?,Price
+78,South,36-50,2024-01-04 05:00:00,What matters most?,Quality
+79,North,36-50,2024-01-04 06:00:00,What matters most?,Product B
+80,South,50+,2024-01-04 07:00:00,What matters most?,Product B
+81,North,18-25,2024-01-04 08:00:00,What matters most?,Product A
+82,South,50+,2024-01-04 09:00:00,What matters most?,Product C
+83,East,18-25,2024-01-04 10:00:00,What matters most?,Product A
+84,South,26-35,2024-01-04 11:00:00,What matters most?,Quality
+85,North,18-25,2024-01-04 12:00:00,What matters most?,Brand
+86,North,18-25,2024-01-04 13:00:00,What matters most?,Brand
+87,West,26-35,2024-01-04 14:00:00,What matters most?,Brand
+88,East,18-25,2024-01-04 15:00:00,What matters most?,Product A
+89,South,50+,2024-01-04 16:00:00,What matters most?,Product C
+90,West,18-25,2024-01-04 17:00:00,What matters most?,Quality
+91,South,26-35,2024-01-04 18:00:00,What matters most?,Product C
+92,South,50+,2024-01-04 19:00:00,What matters most?,Product A
+93,West,26-35,2024-01-04 20:00:00,What matters most?,Brand
+94,West,26-35,2024-01-04 21:00:00,What matters most?,Quality
+95,West,36-50,2024-01-04 22:00:00,What matters most?,Brand
+96,West,36-50,2024-01-04 23:00:00,What matters most?,Brand
+97,West,26-35,2024-01-05 00:00:00,What matters most?,Price
+98,South,26-35,2024-01-05 01:00:00,What matters most?,Product B
+99,West,26-35,2024-01-05 02:00:00,What matters most?,Product A
+100,East,36-50,2024-01-05 03:00:00,What matters most?,Quality
+101,North,36-50,2024-01-05 04:00:00,What matters most?,Product A
+102,West,18-25,2024-01-05 05:00:00,What matters most?,Product A
+103,West,18-25,2024-01-05 06:00:00,What matters most?,Brand
+104,South,26-35,2024-01-05 07:00:00,What matters most?,Product C
+105,West,50+,2024-01-05 08:00:00,What matters most?,Product B
+106,West,50+,2024-01-05 09:00:00,What matters most?,Product C
+107,West,36-50,2024-01-05 10:00:00,What matters most?,Product A
+108,South,36-50,2024-01-05 11:00:00,What matters most?,Product A
+109,West,36-50,2024-01-05 12:00:00,What matters most?,Product C
+110,North,26-35,2024-01-05 13:00:00,What matters most?,Brand
+111,South,50+,2024-01-05 14:00:00,What matters most?,Product B
+112,North,18-25,2024-01-05 15:00:00,What matters most?,Quality
+113,South,26-35,2024-01-05 16:00:00,What matters most?,Quality
+114,West,18-25,2024-01-05 17:00:00,What matters most?,Brand
+115,North,18-25,2024-01-05 18:00:00,What matters most?,Quality
+116,South,26-35,2024-01-05 19:00:00,What matters most?,Price
+117,East,18-25,2024-01-05 20:00:00,What matters most?,Brand
+118,West,50+,2024-01-05 21:00:00,What matters most?,Price
+119,South,18-25,2024-01-05 22:00:00,What matters most?,Quality
+120,East,50+,2024-01-05 23:00:00,What matters most?,Brand
+121,South,50+,2024-01-06 00:00:00,What matters most?,Product A
+122,East,50+,2024-01-06 01:00:00,What matters most?,Price
+123,West,36-50,2024-01-06 02:00:00,What matters most?,Quality
+124,North,18-25,2024-01-06 03:00:00,What matters most?,Quality
+125,East,26-35,2024-01-06 04:00:00,What matters most?,Brand
+126,South,26-35,2024-01-06 05:00:00,What matters most?,Product C
+127,West,18-25,2024-01-06 06:00:00,What matters most?,Brand
+128,East,36-50,2024-01-06 07:00:00,What matters most?,Price
+129,South,36-50,2024-01-06 08:00:00,What matters most?,Brand
+130,South,50+,2024-01-06 09:00:00,What matters most?,Quality
+131,South,18-25,2024-01-06 10:00:00,What matters most?,Quality
+132,East,18-25,2024-01-06 11:00:00,What matters most?,Product A
+133,East,26-35,2024-01-06 12:00:00,What matters most?,Product B
+134,East,18-25,2024-01-06 13:00:00,What matters most?,Brand
+135,North,36-50,2024-01-06 14:00:00,What matters most?,Brand
+136,East,18-25,2024-01-06 15:00:00,What matters most?,Product A
+137,East,26-35,2024-01-06 16:00:00,What matters most?,Quality
+138,East,50+,2024-01-06 17:00:00,What matters most?,Product A
+139,North,26-35,2024-01-06 18:00:00,What matters most?,Product A
+140,East,26-35,2024-01-06 19:00:00,What matters most?,Price
+141,South,50+,2024-01-06 20:00:00,What matters most?,Product A
+142,East,26-35,2024-01-06 21:00:00,What matters most?,Product B
+143,South,26-35,2024-01-06 22:00:00,What matters most?,Product B
+144,South,18-25,2024-01-06 23:00:00,What matters most?,Brand
+145,South,18-25,2024-01-07 00:00:00,What matters most?,Quality
+146,North,50+,2024-01-07 01:00:00,What matters most?,Quality
+147,North,18-25,2024-01-07 02:00:00,What matters most?,Quality
+148,North,18-25,2024-01-07 03:00:00,What matters most?,Quality
+149,East,26-35,2024-01-07 04:00:00,What matters most?,Product A
+150,South,36-50,2024-01-07 05:00:00,What matters most?,Product C
+151,North,18-25,2024-01-07 06:00:00,What matters most?,Brand
+152,North,36-50,2024-01-07 07:00:00,What matters most?,Quality
+153,East,18-25,2024-01-07 08:00:00,What matters most?,Product A
+154,North,18-25,2024-01-07 09:00:00,What matters most?,Product A
+155,East,50+,2024-01-07 10:00:00,What matters most?,Brand
+156,West,50+,2024-01-07 11:00:00,What matters most?,Brand
+157,North,50+,2024-01-07 12:00:00,What matters most?,Quality
+158,West,36-50,2024-01-07 13:00:00,What matters most?,Brand
+159,East,26-35,2024-01-07 14:00:00,What matters most?,Product C
+160,South,18-25,2024-01-07 15:00:00,What matters most?,Brand
+161,North,18-25,2024-01-07 16:00:00,What matters most?,Brand
+162,East,18-25,2024-01-07 17:00:00,What matters most?,Product A
+163,South,36-50,2024-01-07 18:00:00,What matters most?,Product B
+164,South,50+,2024-01-07 19:00:00,What matters most?,Product A
+165,West,26-35,2024-01-07 20:00:00,What matters most?,Brand
+166,East,36-50,2024-01-07 21:00:00,What matters most?,Product B
+167,South,50+,2024-01-07 22:00:00,What matters most?,Product A
+168,North,36-50,2024-01-07 23:00:00,What matters most?,Product C
+169,North,26-35,2024-01-08 00:00:00,What matters most?,Product C
+170,West,50+,2024-01-08 01:00:00,What matters most?,Product C
+171,South,36-50,2024-01-08 02:00:00,What matters most?,Product C
+172,East,26-35,2024-01-08 03:00:00,What matters most?,Brand
+173,North,18-25,2024-01-08 04:00:00,What matters most?,Product A
+174,South,26-35,2024-01-08 05:00:00,What matters most?,Product A
+175,South,18-25,2024-01-08 06:00:00,What matters most?,Product A
+176,West,36-50,2024-01-08 07:00:00,What matters most?,Product C
+177,North,50+,2024-01-08 08:00:00,What matters most?,Price
+178,North,50+,2024-01-08 09:00:00,What matters most?,Product B
+179,East,36-50,2024-01-08 10:00:00,What matters most?,Product B
+180,North,50+,2024-01-08 11:00:00,What matters most?,Product B
+181,East,50+,2024-01-08 12:00:00,What matters most?,Product C
+182,North,18-25,2024-01-08 13:00:00,What matters most?,Product A
+183,West,36-50,2024-01-08 14:00:00,What matters most?,Quality
+184,North,26-35,2024-01-08 15:00:00,What matters most?,Product A
+185,East,18-25,2024-01-08 16:00:00,What matters most?,Brand
+186,East,36-50,2024-01-08 17:00:00,What matters most?,Product C
+187,West,18-25,2024-01-08 18:00:00,What matters most?,Brand
+188,North,26-35,2024-01-08 19:00:00,What matters most?,Brand
+189,North,26-35,2024-01-08 20:00:00,What matters most?,Brand
+190,West,36-50,2024-01-08 21:00:00,What matters most?,Product B
+191,North,26-35,2024-01-08 22:00:00,What matters most?,Price
+192,North,18-25,2024-01-08 23:00:00,What matters most?,Quality
+193,East,26-35,2024-01-09 00:00:00,What matters most?,Price
+194,North,18-25,2024-01-09 01:00:00,What matters most?,Product A
+195,North,18-25,2024-01-09 02:00:00,What matters most?,Quality
+196,West,26-35,2024-01-09 03:00:00,What matters most?,Product A
+197,West,36-50,2024-01-09 04:00:00,What matters most?,Quality
+198,South,50+,2024-01-09 05:00:00,What matters most?,Quality
+199,East,26-35,2024-01-09 06:00:00,What matters most?,Product C
+200,North,18-25,2024-01-09 07:00:00,What matters most?,Brand
+201,North,18-25,2024-01-09 08:00:00,What matters most?,Brand
+202,South,26-35,2024-01-09 09:00:00,What matters most?,Brand
+203,North,36-50,2024-01-09 10:00:00,What matters most?,Product B
+204,East,36-50,2024-01-09 11:00:00,What matters most?,Product A
+205,South,18-25,2024-01-09 12:00:00,What matters most?,Quality
+206,East,18-25,2024-01-09 13:00:00,What matters most?,Product A
+207,South,36-50,2024-01-09 14:00:00,What matters most?,Product A
+208,South,50+,2024-01-09 15:00:00,What matters most?,Product C
+209,West,26-35,2024-01-09 16:00:00,What matters most?,Quality
+210,East,18-25,2024-01-09 17:00:00,What matters most?,Product A
+211,North,18-25,2024-01-09 18:00:00,What matters most?,Product A
+212,North,36-50,2024-01-09 19:00:00,What matters most?,Product A
+213,East,26-35,2024-01-09 20:00:00,What matters most?,Product A
+214,North,36-50,2024-01-09 21:00:00,What matters most?,Price
+215,North,26-35,2024-01-09 22:00:00,What matters most?,Brand
+216,East,26-35,2024-01-09 23:00:00,What matters most?,Quality
+217,South,26-35,2024-01-10 00:00:00,What matters most?,Product A
+218,East,18-25,2024-01-10 01:00:00,What matters most?,Product A
+219,South,50+,2024-01-10 02:00:00,What matters most?,Price
+220,North,36-50,2024-01-10 03:00:00,What matters most?,Product B
+221,North,50+,2024-01-10 04:00:00,What matters most?,Quality
+222,North,36-50,2024-01-10 05:00:00,What matters most?,Product C
+223,West,26-35,2024-01-10 06:00:00,What matters most?,Brand
+224,South,18-25,2024-01-10 07:00:00,What matters most?,Quality
+225,West,50+,2024-01-10 08:00:00,What matters most?,Product A
+226,West,18-25,2024-01-10 09:00:00,What matters most?,Quality
+227,East,36-50,2024-01-10 10:00:00,What matters most?,Quality
+228,West,18-25,2024-01-10 11:00:00,What matters most?,Brand
+229,East,18-25,2024-01-10 12:00:00,What matters most?,Product A
+230,East,50+,2024-01-10 13:00:00,What matters most?,Quality
+231,West,26-35,2024-01-10 14:00:00,What matters most?,Product C
+232,South,18-25,2024-01-10 15:00:00,What matters most?,Product A
+233,South,26-35,2024-01-10 16:00:00,What matters most?,Product B
+234,South,36-50,2024-01-10 17:00:00,What matters most?,Brand
+235,South,18-25,2024-01-10 18:00:00,What matters most?,Product A
+236,South,50+,2024-01-10 19:00:00,What matters most?,Quality
+237,West,36-50,2024-01-10 20:00:00,What matters most?,Price
+238,West,36-50,2024-01-10 21:00:00,What matters most?,Brand
+239,North,50+,2024-01-10 22:00:00,What matters most?,Quality
+240,South,18-25,2024-01-10 23:00:00,What matters most?,Quality
+241,West,18-25,2024-01-11 00:00:00,What matters most?,Product A
+242,North,36-50,2024-01-11 01:00:00,What matters most?,Price
+243,South,18-25,2024-01-11 02:00:00,What matters most?,Quality
+244,East,26-35,2024-01-11 03:00:00,What matters most?,Price
+245,North,50+,2024-01-11 04:00:00,What matters most?,Product B
+246,West,26-35,2024-01-11 05:00:00,What matters most?,Product A
+247,East,18-25,2024-01-11 06:00:00,What matters most?,Product A
+248,East,36-50,2024-01-11 07:00:00,What matters most?,Product C
+249,East,50+,2024-01-11 08:00:00,What matters most?,Brand
+250,North,18-25,2024-01-11 09:00:00,What matters most?,Product A
+251,West,18-25,2024-01-11 10:00:00,What matters most?,Brand
+252,East,36-50,2024-01-11 11:00:00,What matters most?,Product A
+253,South,36-50,2024-01-11 12:00:00,What matters most?,Product B
+254,East,26-35,2024-01-11 13:00:00,What matters most?,Quality
+255,East,50+,2024-01-11 14:00:00,What matters most?,Quality
+256,North,50+,2024-01-11 15:00:00,What matters most?,Brand
+257,North,36-50,2024-01-11 16:00:00,What matters most?,Product A
+258,West,26-35,2024-01-11 17:00:00,What matters most?,Product C
+259,South,50+,2024-01-11 18:00:00,What matters most?,Price
+260,North,36-50,2024-01-11 19:00:00,What matters most?,Product A
+261,East,18-25,2024-01-11 20:00:00,What matters most?,Product A
+262,West,50+,2024-01-11 21:00:00,What matters most?,Price
+263,East,26-35,2024-01-11 22:00:00,What matters most?,Brand
+264,East,26-35,2024-01-11 23:00:00,What matters most?,Product A
+265,North,26-35,2024-01-12 00:00:00,What matters most?,Quality
+266,West,18-25,2024-01-12 01:00:00,What matters most?,Product A
+267,South,50+,2024-01-12 02:00:00,What matters most?,Product C
+268,South,50+,2024-01-12 03:00:00,What matters most?,Product B
+269,North,18-25,2024-01-12 04:00:00,What matters most?,Brand
+270,North,50+,2024-01-12 05:00:00,What matters most?,Price
+271,West,18-25,2024-01-12 06:00:00,What matters most?,Quality
+272,South,18-25,2024-01-12 07:00:00,What matters most?,Quality
+273,South,18-25,2024-01-12 08:00:00,What matters most?,Product A
+274,South,26-35,2024-01-12 09:00:00,What matters most?,Product A
+275,East,50+,2024-01-12 10:00:00,What matters most?,Product C
+276,South,18-25,2024-01-12 11:00:00,What matters most?,Quality
+277,East,50+,2024-01-12 12:00:00,What matters most?,Product A
+278,West,26-35,2024-01-12 13:00:00,What matters most?,Price
+279,East,18-25,2024-01-12 14:00:00,What matters most?,Product A
+280,West,36-50,2024-01-12 15:00:00,What matters most?,Brand
+281,South,26-35,2024-01-12 16:00:00,What matters most?,Product A
+282,South,36-50,2024-01-12 17:00:00,What matters most?,Product B
+283,West,50+,2024-01-12 18:00:00,What matters most?,Quality
+284,North,50+,2024-01-12 19:00:00,What matters most?,Brand
+285,West,26-35,2024-01-12 20:00:00,What matters most?,Price
+286,North,50+,2024-01-12 21:00:00,What matters most?,Product C
+287,East,36-50,2024-01-12 22:00:00,What matters most?,Brand
+288,East,18-25,2024-01-12 23:00:00,What matters most?,Brand
+289,East,18-25,2024-01-13 00:00:00,What matters most?,Brand
+290,South,18-25,2024-01-13 01:00:00,What matters most?,Product A
+291,East,26-35,2024-01-13 02:00:00,What matters most?,Quality
+292,North,50+,2024-01-13 03:00:00,What matters most?,Product C
+293,East,36-50,2024-01-13 04:00:00,What matters most?,Product C
+294,West,50+,2024-01-13 05:00:00,What matters most?,Product C
+295,West,50+,2024-01-13 06:00:00,What matters most?,Product A
+296,South,50+,2024-01-13 07:00:00,What matters most?,Product B
+297,West,18-25,2024-01-13 08:00:00,What matters most?,Brand
+298,North,36-50,2024-01-13 09:00:00,What matters most?,Brand
+299,East,36-50,2024-01-13 10:00:00,What matters most?,Brand
+300,South,50+,2024-01-13 11:00:00,What matters most?,Product C
+301,East,18-25,2024-01-13 12:00:00,What matters most?,Brand
+302,East,18-25,2024-01-13 13:00:00,What matters most?,Product A
+303,North,36-50,2024-01-13 14:00:00,What matters most?,Product A
+304,West,18-25,2024-01-13 15:00:00,What matters most?,Product A
+305,West,18-25,2024-01-13 16:00:00,What matters most?,Brand
+306,East,18-25,2024-01-13 17:00:00,What matters most?,Quality
+307,South,26-35,2024-01-13 18:00:00,What matters most?,Quality
+308,West,50+,2024-01-13 19:00:00,What matters most?,Product C
+309,South,36-50,2024-01-13 20:00:00,What matters most?,Product C
+310,West,36-50,2024-01-13 21:00:00,What matters most?,Price
+311,South,26-35,2024-01-13 22:00:00,What matters most?,Brand
+312,North,50+,2024-01-13 23:00:00,What matters most?,Product C
+313,South,36-50,2024-01-14 00:00:00,What matters most?,Brand
+314,North,18-25,2024-01-14 01:00:00,What matters most?,Quality
+315,North,36-50,2024-01-14 02:00:00,What matters most?,Quality
+316,South,18-25,2024-01-14 03:00:00,What matters most?,Product A
+317,North,26-35,2024-01-14 04:00:00,What matters most?,Price
+318,East,18-25,2024-01-14 05:00:00,What matters most?,Product A
+319,North,36-50,2024-01-14 06:00:00,What matters most?,Product A
+320,West,36-50,2024-01-14 07:00:00,What matters most?,Product B
+321,South,36-50,2024-01-14 08:00:00,What matters most?,Product C
+322,East,26-35,2024-01-14 09:00:00,What matters most?,Price
+323,South,26-35,2024-01-14 10:00:00,What matters most?,Brand
+324,West,50+,2024-01-14 11:00:00,What matters most?,Product A
+325,West,36-50,2024-01-14 12:00:00,What matters most?,Price
+326,West,18-25,2024-01-14 13:00:00,What matters most?,Quality
+327,North,26-35,2024-01-14 14:00:00,What matters most?,Brand
+328,North,36-50,2024-01-14 15:00:00,What matters most?,Product A
+329,South,36-50,2024-01-14 16:00:00,What matters most?,Product C
+330,South,26-35,2024-01-14 17:00:00,What matters most?,Product C
+331,East,50+,2024-01-14 18:00:00,What matters most?,Product B
+332,East,26-35,2024-01-14 19:00:00,What matters most?,Product B
+333,South,26-35,2024-01-14 20:00:00,What matters most?,Product A
+334,North,18-25,2024-01-14 21:00:00,What matters most?,Brand
+335,West,18-25,2024-01-14 22:00:00,What matters most?,Quality
+336,South,50+,2024-01-14 23:00:00,What matters most?,Price
+337,East,36-50,2024-01-15 00:00:00,What matters most?,Price
+338,North,26-35,2024-01-15 01:00:00,What matters most?,Product A
+339,South,50+,2024-01-15 02:00:00,What matters most?,Price
+340,South,18-25,2024-01-15 03:00:00,What matters most?,Quality
+341,North,26-35,2024-01-15 04:00:00,What matters most?,Brand
+342,South,36-50,2024-01-15 05:00:00,What matters most?,Product B
+343,North,18-25,2024-01-15 06:00:00,What matters most?,Quality
+344,West,18-25,2024-01-15 07:00:00,What matters most?,Quality
+345,North,18-25,2024-01-15 08:00:00,What matters most?,Product A
+346,North,50+,2024-01-15 09:00:00,What matters most?,Product C
+347,North,36-50,2024-01-15 10:00:00,What matters most?,Product C
+348,South,26-35,2024-01-15 11:00:00,What matters most?,Price
+349,South,50+,2024-01-15 12:00:00,What matters most?,Product A
+350,North,50+,2024-01-15 13:00:00,What matters most?,Brand
+351,South,50+,2024-01-15 14:00:00,What matters most?,Product A
+352,East,18-25,2024-01-15 15:00:00,What matters most?,Product A
+353,East,36-50,2024-01-15 16:00:00,What matters most?,Quality
+354,South,50+,2024-01-15 17:00:00,What matters most?,Price
+355,South,26-35,2024-01-15 18:00:00,What matters most?,Product B
+356,North,36-50,2024-01-15 19:00:00,What matters most?,Product C
+357,West,26-35,2024-01-15 20:00:00,What matters most?,Product C
+358,South,36-50,2024-01-15 21:00:00,What matters most?,Price
+359,East,26-35,2024-01-15 22:00:00,What matters most?,Product B
+360,North,18-25,2024-01-15 23:00:00,What matters most?,Brand
+361,South,50+,2024-01-16 00:00:00,What matters most?,Price
+362,East,26-35,2024-01-16 01:00:00,What matters most?,Product C
+363,East,36-50,2024-01-16 02:00:00,What matters most?,Product A
+364,West,50+,2024-01-16 03:00:00,What matters most?,Brand
+365,North,50+,2024-01-16 04:00:00,What matters most?,Brand
+366,North,36-50,2024-01-16 05:00:00,What matters most?,Product C
+367,West,26-35,2024-01-16 06:00:00,What matters most?,Quality
+368,West,18-25,2024-01-16 07:00:00,What matters most?,Brand
+369,North,18-25,2024-01-16 08:00:00,What matters most?,Brand
+370,North,26-35,2024-01-16 09:00:00,What matters most?,Product B
+371,South,50+,2024-01-16 10:00:00,What matters most?,Product A
+372,South,50+,2024-01-16 11:00:00,What matters most?,Product B
+373,West,50+,2024-01-16 12:00:00,What matters most?,Brand
+374,South,50+,2024-01-16 13:00:00,What matters most?,Product A
+375,East,26-35,2024-01-16 14:00:00,What matters most?,Price
+376,South,50+,2024-01-16 15:00:00,What matters most?,Product B
+377,South,36-50,2024-01-16 16:00:00,What matters most?,Product B
+378,East,50+,2024-01-16 17:00:00,What matters most?,Price
+379,West,18-25,2024-01-16 18:00:00,What matters most?,Brand
+380,East,50+,2024-01-16 19:00:00,What matters most?,Price
+381,South,26-35,2024-01-16 20:00:00,What matters most?,Product A
+382,West,18-25,2024-01-16 21:00:00,What matters most?,Quality
+383,South,26-35,2024-01-16 22:00:00,What matters most?,Price
+384,East,26-35,2024-01-16 23:00:00,What matters most?,Quality
+385,East,18-25,2024-01-17 00:00:00,What matters most?,Product A
+386,South,26-35,2024-01-17 01:00:00,What matters most?,Product B
+387,North,26-35,2024-01-17 02:00:00,What matters most?,Product A
+388,North,50+,2024-01-17 03:00:00,What matters most?,Product C
+389,East,36-50,2024-01-17 04:00:00,What matters most?,Product A
+390,East,26-35,2024-01-17 05:00:00,What matters most?,Product C
+391,North,26-35,2024-01-17 06:00:00,What matters most?,Price
+392,North,26-35,2024-01-17 07:00:00,What matters most?,Brand
+393,South,50+,2024-01-17 08:00:00,What matters most?,Quality
+394,South,36-50,2024-01-17 09:00:00,What matters most?,Product A
+395,North,18-25,2024-01-17 10:00:00,What matters most?,Product A
+396,South,50+,2024-01-17 11:00:00,What matters most?,Product C
+397,South,50+,2024-01-17 12:00:00,What matters most?,Product B
+398,West,36-50,2024-01-17 13:00:00,What matters most?,Brand
+399,South,36-50,2024-01-17 14:00:00,What matters most?,Product C
+400,East,50+,2024-01-17 15:00:00,What matters most?,Product A
+401,South,18-25,2024-01-17 16:00:00,What matters most?,Brand
+402,South,50+,2024-01-17 17:00:00,What matters most?,Product B
+403,North,36-50,2024-01-17 18:00:00,What matters most?,Brand
+404,East,18-25,2024-01-17 19:00:00,What matters most?,Brand
+405,South,36-50,2024-01-17 20:00:00,What matters most?,Product A
+406,South,18-25,2024-01-17 21:00:00,What matters most?,Quality
+407,West,26-35,2024-01-17 22:00:00,What matters most?,Product A
+408,South,36-50,2024-01-17 23:00:00,What matters most?,Product C
+409,South,36-50,2024-01-18 00:00:00,What matters most?,Product A
+410,West,50+,2024-01-18 01:00:00,What matters most?,Product B
+411,North,36-50,2024-01-18 02:00:00,What matters most?,Brand
+412,South,36-50,2024-01-18 03:00:00,What matters most?,Product C
+413,West,26-35,2024-01-18 04:00:00,What matters most?,Product A
+414,East,36-50,2024-01-18 05:00:00,What matters most?,Quality
+415,North,26-35,2024-01-18 06:00:00,What matters most?,Quality
+416,East,26-35,2024-01-18 07:00:00,What matters most?,Brand
+417,East,26-35,2024-01-18 08:00:00,What matters most?,Price
+418,West,26-35,2024-01-18 09:00:00,What matters most?,Price
+419,South,18-25,2024-01-18 10:00:00,What matters most?,Quality
+420,West,50+,2024-01-18 11:00:00,What matters most?,Product C
+421,West,18-25,2024-01-18 12:00:00,What matters most?,Brand
+422,West,36-50,2024-01-18 13:00:00,What matters most?,Price
+423,West,18-25,2024-01-18 14:00:00,What matters most?,Product A
+424,North,18-25,2024-01-18 15:00:00,What matters most?,Product A
+425,South,36-50,2024-01-18 16:00:00,What matters most?,Product B
+426,East,36-50,2024-01-18 17:00:00,What matters most?,Product A
+427,East,36-50,2024-01-18 18:00:00,What matters most?,Product C
+428,South,18-25,2024-01-18 19:00:00,What matters most?,Product A
+429,East,18-25,2024-01-18 20:00:00,What matters most?,Brand
+430,South,36-50,2024-01-18 21:00:00,What matters most?,Brand
+431,East,50+,2024-01-18 22:00:00,What matters most?,Product A
+432,West,50+,2024-01-18 23:00:00,What matters most?,Quality
+433,East,26-35,2024-01-19 00:00:00,What matters most?,Price
+434,South,36-50,2024-01-19 01:00:00,What matters most?,Price
+435,South,26-35,2024-01-19 02:00:00,What matters most?,Product B
+436,South,50+,2024-01-19 03:00:00,What matters most?,Product B
+437,South,26-35,2024-01-19 04:00:00,What matters most?,Price
+438,South,36-50,2024-01-19 05:00:00,What matters most?,Brand
+439,North,36-50,2024-01-19 06:00:00,What matters most?,Product C
+440,North,36-50,2024-01-19 07:00:00,What matters most?,Brand
+441,East,18-25,2024-01-19 08:00:00,What matters most?,Product A
+442,South,26-35,2024-01-19 09:00:00,What matters most?,Product A
+443,East,50+,2024-01-19 10:00:00,What matters most?,Price
+444,South,50+,2024-01-19 11:00:00,What matters most?,Product B
+445,South,50+,2024-01-19 12:00:00,What matters most?,Product B
+446,North,18-25,2024-01-19 13:00:00,What matters most?,Quality
+447,North,18-25,2024-01-19 14:00:00,What matters most?,Quality
+448,West,36-50,2024-01-19 15:00:00,What matters most?,Product C
+449,North,50+,2024-01-19 16:00:00,What matters most?,Price
+450,West,18-25,2024-01-19 17:00:00,What matters most?,Brand
+451,West,36-50,2024-01-19 18:00:00,What matters most?,Brand
+452,West,50+,2024-01-19 19:00:00,What matters most?,Product A
+453,West,26-35,2024-01-19 20:00:00,What matters most?,Product A
+454,West,36-50,2024-01-19 21:00:00,What matters most?,Price
+455,East,18-25,2024-01-19 22:00:00,What matters most?,Quality
+456,North,18-25,2024-01-19 23:00:00,What matters most?,Brand
+457,West,36-50,2024-01-20 00:00:00,What matters most?,Product B
+458,South,36-50,2024-01-20 01:00:00,What matters most?,Price
+459,North,18-25,2024-01-20 02:00:00,What matters most?,Product A
+460,North,26-35,2024-01-20 03:00:00,What matters most?,Quality
+461,West,50+,2024-01-20 04:00:00,What matters most?,Brand
+462,East,26-35,2024-01-20 05:00:00,What matters most?,Product C
+463,West,36-50,2024-01-20 06:00:00,What matters most?,Product C
+464,East,26-35,2024-01-20 07:00:00,What matters most?,Price
+465,South,18-25,2024-01-20 08:00:00,What matters most?,Product A
+466,North,36-50,2024-01-20 09:00:00,What matters most?,Product B
+467,South,50+,2024-01-20 10:00:00,What matters most?,Price
+468,East,18-25,2024-01-20 11:00:00,What matters most?,Product A
+469,East,18-25,2024-01-20 12:00:00,What matters most?,Quality
+470,South,50+,2024-01-20 13:00:00,What matters most?,Product B
+471,East,50+,2024-01-20 14:00:00,What matters most?,Brand
+472,South,26-35,2024-01-20 15:00:00,What matters most?,Brand
+473,North,36-50,2024-01-20 16:00:00,What matters most?,Price
+474,South,50+,2024-01-20 17:00:00,What matters most?,Product B
+475,North,50+,2024-01-20 18:00:00,What matters most?,Brand
+476,South,36-50,2024-01-20 19:00:00,What matters most?,Product C
+477,East,50+,2024-01-20 20:00:00,What matters most?,Brand
+478,South,50+,2024-01-20 21:00:00,What matters most?,Brand
+479,East,26-35,2024-01-20 22:00:00,What matters most?,Product B
+480,South,18-25,2024-01-20 23:00:00,What matters most?,Brand
+481,South,18-25,2024-01-21 00:00:00,What matters most?,Product A
+482,West,18-25,2024-01-21 01:00:00,What matters most?,Brand
+483,East,18-25,2024-01-21 02:00:00,What matters most?,Product A
+484,West,50+,2024-01-21 03:00:00,What matters most?,Brand
+485,East,36-50,2024-01-21 04:00:00,What matters most?,Product A
+486,West,36-50,2024-01-21 05:00:00,What matters most?,Product B
+487,North,26-35,2024-01-21 06:00:00,What matters most?,Product B
+488,South,26-35,2024-01-21 07:00:00,What matters most?,Product B
+489,East,50+,2024-01-21 08:00:00,What matters most?,Product A
+490,East,36-50,2024-01-21 09:00:00,What matters most?,Product B
+491,South,36-50,2024-01-21 10:00:00,What matters most?,Price
+492,East,18-25,2024-01-21 11:00:00,What matters most?,Quality
+493,East,50+,2024-01-21 12:00:00,What matters most?,Quality
+494,West,50+,2024-01-21 13:00:00,What matters most?,Product A
+495,East,18-25,2024-01-21 14:00:00,What matters most?,Quality
+496,North,50+,2024-01-21 15:00:00,What matters most?,Product B
+497,North,50+,2024-01-21 16:00:00,What matters most?,Price
+498,South,26-35,2024-01-21 17:00:00,What matters most?,Brand
+499,East,36-50,2024-01-21 18:00:00,What matters most?,Product C
+500,South,50+,2024-01-21 19:00:00,What matters most?,Product C
+501,North,26-35,2024-01-21 20:00:00,What matters most?,Product B
+502,East,36-50,2024-01-21 21:00:00,What matters most?,Price
+503,East,18-25,2024-01-21 22:00:00,What matters most?,Brand
+504,South,26-35,2024-01-21 23:00:00,What matters most?,Quality
+505,North,26-35,2024-01-22 00:00:00,What matters most?,Quality
+506,East,36-50,2024-01-22 01:00:00,What matters most?,Quality
+507,South,18-25,2024-01-22 02:00:00,What matters most?,Quality
+508,North,26-35,2024-01-22 03:00:00,What matters most?,Product C
+509,South,50+,2024-01-22 04:00:00,What matters most?,Price
+510,West,50+,2024-01-22 05:00:00,What matters most?,Product A
+511,East,50+,2024-01-22 06:00:00,What matters most?,Quality
+512,West,18-25,2024-01-22 07:00:00,What matters most?,Quality
+513,North,26-35,2024-01-22 08:00:00,What matters most?,Brand
+514,West,50+,2024-01-22 09:00:00,What matters most?,Product A
+515,West,18-25,2024-01-22 10:00:00,What matters most?,Brand
+516,North,50+,2024-01-22 11:00:00,What matters most?,Price
+517,South,36-50,2024-01-22 12:00:00,What matters most?,Price
+518,West,26-35,2024-01-22 13:00:00,What matters most?,Product A
+519,South,26-35,2024-01-22 14:00:00,What matters most?,Quality
+520,West,18-25,2024-01-22 15:00:00,What matters most?,Product A
+521,South,18-25,2024-01-22 16:00:00,What matters most?,Quality
+522,North,26-35,2024-01-22 17:00:00,What matters most?,Quality
+523,West,50+,2024-01-22 18:00:00,What matters most?,Product B
+524,North,50+,2024-01-22 19:00:00,What matters most?,Price
+525,West,36-50,2024-01-22 20:00:00,What matters most?,Quality
+526,North,50+,2024-01-22 21:00:00,What matters most?,Quality
+527,North,18-25,2024-01-22 22:00:00,What matters most?,Brand
+528,West,18-25,2024-01-22 23:00:00,What matters most?,Quality
+529,West,50+,2024-01-23 00:00:00,What matters most?,Product B
+530,West,18-25,2024-01-23 01:00:00,What matters most?,Quality
+531,East,26-35,2024-01-23 02:00:00,What matters most?,Product C
+532,South,26-35,2024-01-23 03:00:00,What matters most?,Quality
+533,East,50+,2024-01-23 04:00:00,What matters most?,Brand
+534,East,26-35,2024-01-23 05:00:00,What matters most?,Product C
+535,North,26-35,2024-01-23 06:00:00,What matters most?,Price
+536,West,36-50,2024-01-23 07:00:00,What matters most?,Price
+537,South,36-50,2024-01-23 08:00:00,What matters most?,Product A
+538,North,26-35,2024-01-23 09:00:00,What matters most?,Brand
+539,East,50+,2024-01-23 10:00:00,What matters most?,Product A
+540,West,36-50,2024-01-23 11:00:00,What matters most?,Product C
+541,North,18-25,2024-01-23 12:00:00,What matters most?,Quality
+542,West,18-25,2024-01-23 13:00:00,What matters most?,Quality
+543,North,18-25,2024-01-23 14:00:00,What matters most?,Brand
+544,West,50+,2024-01-23 15:00:00,What matters most?,Product B
+545,East,26-35,2024-01-23 16:00:00,What matters most?,Product C
+546,South,18-25,2024-01-23 17:00:00,What matters most?,Brand
+547,East,50+,2024-01-23 18:00:00,What matters most?,Product C
+548,South,36-50,2024-01-23 19:00:00,What matters most?,Quality
+549,West,26-35,2024-01-23 20:00:00,What matters most?,Price
+550,North,36-50,2024-01-23 21:00:00,What matters most?,Price
+551,East,50+,2024-01-23 22:00:00,What matters most?,Product C
+552,South,18-25,2024-01-23 23:00:00,What matters most?,Brand
+553,East,18-25,2024-01-24 00:00:00,What matters most?,Quality
+554,South,50+,2024-01-24 01:00:00,What matters most?,Brand
+555,East,18-25,2024-01-24 02:00:00,What matters most?,Quality
+556,South,26-35,2024-01-24 03:00:00,What matters most?,Product B
+557,South,50+,2024-01-24 04:00:00,What matters most?,Quality
+558,West,36-50,2024-01-24 05:00:00,What matters most?,Product B
+559,South,50+,2024-01-24 06:00:00,What matters most?,Product B
+560,West,26-35,2024-01-24 07:00:00,What matters most?,Product C
+561,South,26-35,2024-01-24 08:00:00,What matters most?,Price
+562,North,50+,2024-01-24 09:00:00,What matters most?,Price
+563,North,50+,2024-01-24 10:00:00,What matters most?,Price
+564,North,18-25,2024-01-24 11:00:00,What matters most?,Quality
+565,South,26-35,2024-01-24 12:00:00,What matters most?,Product A
+566,West,50+,2024-01-24 13:00:00,What matters most?,Product B
+567,West,50+,2024-01-24 14:00:00,What matters most?,Product C
+568,South,26-35,2024-01-24 15:00:00,What matters most?,Brand
+569,North,50+,2024-01-24 16:00:00,What matters most?,Quality
+570,North,18-25,2024-01-24 17:00:00,What matters most?,Brand
+571,West,26-35,2024-01-24 18:00:00,What matters most?,Brand
+572,North,18-25,2024-01-24 19:00:00,What matters most?,Quality
+573,East,18-25,2024-01-24 20:00:00,What matters most?,Product A
+574,West,18-25,2024-01-24 21:00:00,What matters most?,Quality
+575,North,18-25,2024-01-24 22:00:00,What matters most?,Product A
+576,West,26-35,2024-01-24 23:00:00,What matters most?,Quality
+577,East,18-25,2024-01-25 00:00:00,What matters most?,Quality
+578,West,18-25,2024-01-25 01:00:00,What matters most?,Brand
+579,West,50+,2024-01-25 02:00:00,What matters most?,Product A
+580,West,26-35,2024-01-25 03:00:00,What matters most?,Quality
+581,West,26-35,2024-01-25 04:00:00,What matters most?,Brand
+582,East,36-50,2024-01-25 05:00:00,What matters most?,Brand
+583,South,26-35,2024-01-25 06:00:00,What matters most?,Product A
+584,West,26-35,2024-01-25 07:00:00,What matters most?,Product A
+585,West,36-50,2024-01-25 08:00:00,What matters most?,Price
+586,North,26-35,2024-01-25 09:00:00,What matters most?,Brand
+587,West,26-35,2024-01-25 10:00:00,What matters most?,Quality
+588,North,26-35,2024-01-25 11:00:00,What matters most?,Brand
+589,South,26-35,2024-01-25 12:00:00,What matters most?,Price
+590,East,36-50,2024-01-25 13:00:00,What matters most?,Product C
+591,East,26-35,2024-01-25 14:00:00,What matters most?,Product A
+592,South,26-35,2024-01-25 15:00:00,What matters most?,Product A
+593,East,36-50,2024-01-25 16:00:00,What matters most?,Price
+594,South,50+,2024-01-25 17:00:00,What matters most?,Quality
+595,South,18-25,2024-01-25 18:00:00,What matters most?,Quality
+596,South,50+,2024-01-25 19:00:00,What matters most?,Product B
+597,East,36-50,2024-01-25 20:00:00,What matters most?,Product A
+598,North,18-25,2024-01-25 21:00:00,What matters most?,Product A
+599,South,36-50,2024-01-25 22:00:00,What matters most?,Price
+600,West,36-50,2024-01-25 23:00:00,What matters most?,Price
+601,East,26-35,2024-01-26 00:00:00,What matters most?,Product A
+602,South,18-25,2024-01-26 01:00:00,What matters most?,Product A
+603,South,26-35,2024-01-26 02:00:00,What matters most?,Product B
+604,West,18-25,2024-01-26 03:00:00,What matters most?,Quality
+605,North,36-50,2024-01-26 04:00:00,What matters most?,Product A
+606,North,36-50,2024-01-26 05:00:00,What matters most?,Quality
+607,North,50+,2024-01-26 06:00:00,What matters most?,Product A
+608,South,18-25,2024-01-26 07:00:00,What matters most?,Product A
+609,South,26-35,2024-01-26 08:00:00,What matters most?,Brand
+610,South,50+,2024-01-26 09:00:00,What matters most?,Brand
+611,East,50+,2024-01-26 10:00:00,What matters most?,Product C
+612,West,50+,2024-01-26 11:00:00,What matters most?,Brand
+613,South,26-35,2024-01-26 12:00:00,What matters most?,Price
+614,West,50+,2024-01-26 13:00:00,What matters most?,Price
+615,West,26-35,2024-01-26 14:00:00,What matters most?,Product C
+616,North,50+,2024-01-26 15:00:00,What matters most?,Product B
+617,East,26-35,2024-01-26 16:00:00,What matters most?,Quality
+618,South,36-50,2024-01-26 17:00:00,What matters most?,Product A
+619,North,36-50,2024-01-26 18:00:00,What matters most?,Product A
+620,North,36-50,2024-01-26 19:00:00,What matters most?,Product C
+621,South,36-50,2024-01-26 20:00:00,What matters most?,Price
+622,West,36-50,2024-01-26 21:00:00,What matters most?,Product A
+623,North,50+,2024-01-26 22:00:00,What matters most?,Price
+624,West,50+,2024-01-26 23:00:00,What matters most?,Product B
+625,East,50+,2024-01-27 00:00:00,What matters most?,Quality
+626,West,26-35,2024-01-27 01:00:00,What matters most?,Product B
+627,East,26-35,2024-01-27 02:00:00,What matters most?,Product C
+628,West,26-35,2024-01-27 03:00:00,What matters most?,Brand
+629,North,26-35,2024-01-27 04:00:00,What matters most?,Brand
+630,North,36-50,2024-01-27 05:00:00,What matters most?,Brand
+631,East,36-50,2024-01-27 06:00:00,What matters most?,Product B
+632,South,36-50,2024-01-27 07:00:00,What matters most?,Product A
+633,East,18-25,2024-01-27 08:00:00,What matters most?,Product A
+634,East,50+,2024-01-27 09:00:00,What matters most?,Brand
+635,West,26-35,2024-01-27 10:00:00,What matters most?,Product C
+636,West,26-35,2024-01-27 11:00:00,What matters most?,Product C
+637,East,36-50,2024-01-27 12:00:00,What matters most?,Brand
+638,North,26-35,2024-01-27 13:00:00,What matters most?,Brand
+639,West,26-35,2024-01-27 14:00:00,What matters most?,Quality
+640,South,50+,2024-01-27 15:00:00,What matters most?,Brand
+641,West,36-50,2024-01-27 16:00:00,What matters most?,Quality
+642,West,50+,2024-01-27 17:00:00,What matters most?,Product C
+643,South,18-25,2024-01-27 18:00:00,What matters most?,Brand
+644,East,18-25,2024-01-27 19:00:00,What matters most?,Quality
+645,South,18-25,2024-01-27 20:00:00,What matters most?,Quality
+646,East,36-50,2024-01-27 21:00:00,What matters most?,Product C
+647,East,26-35,2024-01-27 22:00:00,What matters most?,Quality
+648,East,36-50,2024-01-27 23:00:00,What matters most?,Product B
+649,South,36-50,2024-01-28 00:00:00,What matters most?,Quality
+650,East,26-35,2024-01-28 01:00:00,What matters most?,Product B
+651,North,50+,2024-01-28 02:00:00,What matters most?,Product B
+652,South,18-25,2024-01-28 03:00:00,What matters most?,Quality
+653,North,50+,2024-01-28 04:00:00,What matters most?,Product A
+654,East,18-25,2024-01-28 05:00:00,What matters most?,Product A
+655,West,36-50,2024-01-28 06:00:00,What matters most?,Brand
+656,East,18-25,2024-01-28 07:00:00,What matters most?,Quality
+657,North,36-50,2024-01-28 08:00:00,What matters most?,Product A
+658,North,50+,2024-01-28 09:00:00,What matters most?,Quality
+659,South,36-50,2024-01-28 10:00:00,What matters most?,Product A
+660,West,50+,2024-01-28 11:00:00,What matters most?,Price
+661,South,26-35,2024-01-28 12:00:00,What matters most?,Price
+662,North,26-35,2024-01-28 13:00:00,What matters most?,Product B
+663,East,26-35,2024-01-28 14:00:00,What matters most?,Product B
+664,West,36-50,2024-01-28 15:00:00,What matters most?,Brand
+665,East,26-35,2024-01-28 16:00:00,What matters most?,Product C
+666,East,18-25,2024-01-28 17:00:00,What matters most?,Quality
+667,West,50+,2024-01-28 18:00:00,What matters most?,Price
+668,South,50+,2024-01-28 19:00:00,What matters most?,Product B
+669,East,18-25,2024-01-28 20:00:00,What matters most?,Brand
+670,North,36-50,2024-01-28 21:00:00,What matters most?,Product A
+671,East,36-50,2024-01-28 22:00:00,What matters most?,Product B
+672,West,50+,2024-01-28 23:00:00,What matters most?,Product B
+673,West,26-35,2024-01-29 00:00:00,What matters most?,Price
+674,West,36-50,2024-01-29 01:00:00,What matters most?,Price
+675,South,36-50,2024-01-29 02:00:00,What matters most?,Product B
+676,East,18-25,2024-01-29 03:00:00,What matters most?,Brand
+677,South,18-25,2024-01-29 04:00:00,What matters most?,Brand
+678,South,26-35,2024-01-29 05:00:00,What matters most?,Product C
+679,West,36-50,2024-01-29 06:00:00,What matters most?,Product B
+680,West,36-50,2024-01-29 07:00:00,What matters most?,Brand
+681,South,18-25,2024-01-29 08:00:00,What matters most?,Product A
+682,East,36-50,2024-01-29 09:00:00,What matters most?,Brand
+683,North,50+,2024-01-29 10:00:00,What matters most?,Quality
+684,South,18-25,2024-01-29 11:00:00,What matters most?,Quality
+685,East,26-35,2024-01-29 12:00:00,What matters most?,Product B
+686,West,18-25,2024-01-29 13:00:00,What matters most?,Brand
+687,West,36-50,2024-01-29 14:00:00,What matters most?,Quality
+688,East,26-35,2024-01-29 15:00:00,What matters most?,Price
+689,North,18-25,2024-01-29 16:00:00,What matters most?,Brand
+690,West,50+,2024-01-29 17:00:00,What matters most?,Product C
+691,West,50+,2024-01-29 18:00:00,What matters most?,Product A
+692,West,18-25,2024-01-29 19:00:00,What matters most?,Brand
+693,East,50+,2024-01-29 20:00:00,What matters most?,Product A
+694,South,50+,2024-01-29 21:00:00,What matters most?,Brand
+695,West,50+,2024-01-29 22:00:00,What matters most?,Product A
+696,South,26-35,2024-01-29 23:00:00,What matters most?,Brand
+697,North,50+,2024-01-30 00:00:00,What matters most?,Price
+698,West,50+,2024-01-30 01:00:00,What matters most?,Product A
+699,West,50+,2024-01-30 02:00:00,What matters most?,Product B
+700,North,26-35,2024-01-30 03:00:00,What matters most?,Brand
+701,West,18-25,2024-01-30 04:00:00,What matters most?,Quality
+702,South,36-50,2024-01-30 05:00:00,What matters most?,Quality
+703,East,50+,2024-01-30 06:00:00,What matters most?,Brand
+704,South,18-25,2024-01-30 07:00:00,What matters most?,Quality
+705,East,50+,2024-01-30 08:00:00,What matters most?,Brand
+706,East,26-35,2024-01-30 09:00:00,What matters most?,Product B
+707,South,18-25,2024-01-30 10:00:00,What matters most?,Quality
+708,South,26-35,2024-01-30 11:00:00,What matters most?,Brand
+709,South,50+,2024-01-30 12:00:00,What matters most?,Product A
+710,South,50+,2024-01-30 13:00:00,What matters most?,Quality
+711,North,26-35,2024-01-30 14:00:00,What matters most?,Product C
+712,West,36-50,2024-01-30 15:00:00,What matters most?,Price
+713,East,26-35,2024-01-30 16:00:00,What matters most?,Quality
+714,South,50+,2024-01-30 17:00:00,What matters most?,Brand
+715,South,26-35,2024-01-30 18:00:00,What matters most?,Product B
+716,South,36-50,2024-01-30 19:00:00,What matters most?,Product B
+717,North,26-35,2024-01-30 20:00:00,What matters most?,Product A
+718,South,36-50,2024-01-30 21:00:00,What matters most?,Product B
+719,South,36-50,2024-01-30 22:00:00,What matters most?,Price
+720,South,26-35,2024-01-30 23:00:00,What matters most?,Product B
+721,West,26-35,2024-01-31 00:00:00,What matters most?,Product A
+722,North,18-25,2024-01-31 01:00:00,What matters most?,Product A
+723,South,50+,2024-01-31 02:00:00,What matters most?,Brand
+724,East,36-50,2024-01-31 03:00:00,What matters most?,Brand
+725,East,18-25,2024-01-31 04:00:00,What matters most?,Product A
+726,East,26-35,2024-01-31 05:00:00,What matters most?,Quality
+727,North,50+,2024-01-31 06:00:00,What matters most?,Brand
+728,North,18-25,2024-01-31 07:00:00,What matters most?,Brand
+729,East,36-50,2024-01-31 08:00:00,What matters most?,Product B
+730,South,18-25,2024-01-31 09:00:00,What matters most?,Quality
+731,North,36-50,2024-01-31 10:00:00,What matters most?,Product C
+732,East,26-35,2024-01-31 11:00:00,What matters most?,Product B
+733,East,50+,2024-01-31 12:00:00,What matters most?,Product C
+734,South,50+,2024-01-31 13:00:00,What matters most?,Brand
+735,West,50+,2024-01-31 14:00:00,What matters most?,Product A
+736,North,26-35,2024-01-31 15:00:00,What matters most?,Product B
+737,South,36-50,2024-01-31 16:00:00,What matters most?,Price
+738,East,26-35,2024-01-31 17:00:00,What matters most?,Product A
+739,East,50+,2024-01-31 18:00:00,What matters most?,Price
+740,South,26-35,2024-01-31 19:00:00,What matters most?,Product C
+741,North,26-35,2024-01-31 20:00:00,What matters most?,Quality
+742,West,26-35,2024-01-31 21:00:00,What matters most?,Product A
+743,West,36-50,2024-01-31 22:00:00,What matters most?,Product C
+744,East,18-25,2024-01-31 23:00:00,What matters most?,Brand
+745,North,18-25,2024-02-01 00:00:00,What matters most?,Quality
+746,West,26-35,2024-02-01 01:00:00,What matters most?,Brand
+747,North,18-25,2024-02-01 02:00:00,What matters most?,Quality
+748,North,18-25,2024-02-01 03:00:00,What matters most?,Quality
+749,East,26-35,2024-02-01 04:00:00,What matters most?,Product A
+750,West,26-35,2024-02-01 05:00:00,What matters most?,Product A
+751,South,50+,2024-02-01 06:00:00,What matters most?,Product C
+752,East,18-25,2024-02-01 07:00:00,What matters most?,Product A
+753,West,36-50,2024-02-01 08:00:00,What matters most?,Product A
+754,West,26-35,2024-02-01 09:00:00,What matters most?,Product C
+755,West,50+,2024-02-01 10:00:00,What matters most?,Brand
+756,West,36-50,2024-02-01 11:00:00,What matters most?,Price
+757,West,18-25,2024-02-01 12:00:00,What matters most?,Product A
+758,North,50+,2024-02-01 13:00:00,What matters most?,Brand
+759,East,26-35,2024-02-01 14:00:00,What matters most?,Brand
+760,North,36-50,2024-02-01 15:00:00,What matters most?,Price
+761,South,26-35,2024-02-01 16:00:00,What matters most?,Brand
+762,West,18-25,2024-02-01 17:00:00,What matters most?,Quality
+763,East,36-50,2024-02-01 18:00:00,What matters most?,Price
+764,West,18-25,2024-02-01 19:00:00,What matters most?,Brand
+765,East,18-25,2024-02-01 20:00:00,What matters most?,Quality
+766,North,50+,2024-02-01 21:00:00,What matters most?,Product C
+767,East,26-35,2024-02-01 22:00:00,What matters most?,Brand
+768,South,36-50,2024-02-01 23:00:00,What matters most?,Quality
+769,South,18-25,2024-02-02 00:00:00,What matters most?,Quality
+770,East,18-25,2024-02-02 01:00:00,What matters most?,Brand
+771,East,36-50,2024-02-02 02:00:00,What matters most?,Product A
+772,East,18-25,2024-02-02 03:00:00,What matters most?,Quality
+773,East,50+,2024-02-02 04:00:00,What matters most?,Brand
+774,South,50+,2024-02-02 05:00:00,What matters most?,Price
+775,West,50+,2024-02-02 06:00:00,What matters most?,Product A
+776,East,50+,2024-02-02 07:00:00,What matters most?,Product B
+777,East,18-25,2024-02-02 08:00:00,What matters most?,Brand
+778,South,36-50,2024-02-02 09:00:00,What matters most?,Price
+779,South,36-50,2024-02-02 10:00:00,What matters most?,Price
+780,North,36-50,2024-02-02 11:00:00,What matters most?,Price
+781,East,36-50,2024-02-02 12:00:00,What matters most?,Brand
+782,North,26-35,2024-02-02 13:00:00,What matters most?,Product C
+783,South,36-50,2024-02-02 14:00:00,What matters most?,Brand
+784,South,26-35,2024-02-02 15:00:00,What matters most?,Brand
+785,West,26-35,2024-02-02 16:00:00,What matters most?,Product B
+786,East,50+,2024-02-02 17:00:00,What matters most?,Product B
+787,North,26-35,2024-02-02 18:00:00,What matters most?,Product C
+788,South,18-25,2024-02-02 19:00:00,What matters most?,Product A
+789,South,26-35,2024-02-02 20:00:00,What matters most?,Quality
+790,North,50+,2024-02-02 21:00:00,What matters most?,Product C
+791,West,26-35,2024-02-02 22:00:00,What matters most?,Product B
+792,South,18-25,2024-02-02 23:00:00,What matters most?,Product A
+793,East,18-25,2024-02-03 00:00:00,What matters most?,Brand
+794,South,18-25,2024-02-03 01:00:00,What matters most?,Product A
+795,East,50+,2024-02-03 02:00:00,What matters most?,Product C
+796,North,50+,2024-02-03 03:00:00,What matters most?,Quality
+797,East,36-50,2024-02-03 04:00:00,What matters most?,Quality
+798,North,50+,2024-02-03 05:00:00,What matters most?,Product C
+799,East,18-25,2024-02-03 06:00:00,What matters most?,Product A
+800,North,18-25,2024-02-03 07:00:00,What matters most?,Brand
+801,East,50+,2024-02-03 08:00:00,What matters most?,Quality
+802,West,26-35,2024-02-03 09:00:00,What matters most?,Price
+803,East,50+,2024-02-03 10:00:00,What matters most?,Brand
+804,East,50+,2024-02-03 11:00:00,What matters most?,Product C
+805,West,18-25,2024-02-03 12:00:00,What matters most?,Product A
+806,South,36-50,2024-02-03 13:00:00,What matters most?,Product C
+807,South,18-25,2024-02-03 14:00:00,What matters most?,Quality
+808,East,36-50,2024-02-03 15:00:00,What matters most?,Brand
+809,West,18-25,2024-02-03 16:00:00,What matters most?,Quality
+810,East,50+,2024-02-03 17:00:00,What matters most?,Quality
+811,North,18-25,2024-02-03 18:00:00,What matters most?,Brand
+812,North,18-25,2024-02-03 19:00:00,What matters most?,Product A
+813,East,18-25,2024-02-03 20:00:00,What matters most?,Quality
+814,South,50+,2024-02-03 21:00:00,What matters most?,Price
+815,South,50+,2024-02-03 22:00:00,What matters most?,Product A
+816,East,50+,2024-02-03 23:00:00,What matters most?,Price
+817,East,50+,2024-02-04 00:00:00,What matters most?,Product B
+818,North,36-50,2024-02-04 01:00:00,What matters most?,Price
+819,South,36-50,2024-02-04 02:00:00,What matters most?,Product B
+820,East,26-35,2024-02-04 03:00:00,What matters most?,Product B
+821,North,50+,2024-02-04 04:00:00,What matters most?,Product B
+822,South,36-50,2024-02-04 05:00:00,What matters most?,Product A
+823,West,18-25,2024-02-04 06:00:00,What matters most?,Quality
+824,North,50+,2024-02-04 07:00:00,What matters most?,Price
+825,South,26-35,2024-02-04 08:00:00,What matters most?,Product A
+826,South,26-35,2024-02-04 09:00:00,What matters most?,Brand
+827,North,26-35,2024-02-04 10:00:00,What matters most?,Quality
+828,West,18-25,2024-02-04 11:00:00,What matters most?,Product A
+829,North,36-50,2024-02-04 12:00:00,What matters most?,Quality
+830,South,18-25,2024-02-04 13:00:00,What matters most?,Product A
+831,East,50+,2024-02-04 14:00:00,What matters most?,Product C
+832,East,26-35,2024-02-04 15:00:00,What matters most?,Product A
+833,North,18-25,2024-02-04 16:00:00,What matters most?,Quality
+834,South,18-25,2024-02-04 17:00:00,What matters most?,Quality
+835,East,36-50,2024-02-04 18:00:00,What matters most?,Brand
+836,South,36-50,2024-02-04 19:00:00,What matters most?,Brand
+837,North,26-35,2024-02-04 20:00:00,What matters most?,Brand
+838,East,18-25,2024-02-04 21:00:00,What matters most?,Brand
+839,South,18-25,2024-02-04 22:00:00,What matters most?,Brand
+840,East,36-50,2024-02-04 23:00:00,What matters most?,Product B
+841,North,18-25,2024-02-05 00:00:00,What matters most?,Quality
+842,South,18-25,2024-02-05 01:00:00,What matters most?,Brand
+843,East,18-25,2024-02-05 02:00:00,What matters most?,Quality
+844,North,36-50,2024-02-05 03:00:00,What matters most?,Product B
+845,East,26-35,2024-02-05 04:00:00,What matters most?,Brand
+846,East,50+,2024-02-05 05:00:00,What matters most?,Brand
+847,West,26-35,2024-02-05 06:00:00,What matters most?,Product C
+848,West,50+,2024-02-05 07:00:00,What matters most?,Quality
+849,North,18-25,2024-02-05 08:00:00,What matters most?,Quality
+850,West,26-35,2024-02-05 09:00:00,What matters most?,Quality
+851,North,50+,2024-02-05 10:00:00,What matters most?,Quality
+852,West,36-50,2024-02-05 11:00:00,What matters most?,Product A
+853,East,36-50,2024-02-05 12:00:00,What matters most?,Product C
+854,North,26-35,2024-02-05 13:00:00,What matters most?,Product A
+855,North,26-35,2024-02-05 14:00:00,What matters most?,Quality
+856,East,18-25,2024-02-05 15:00:00,What matters most?,Brand
+857,North,26-35,2024-02-05 16:00:00,What matters most?,Quality
+858,North,18-25,2024-02-05 17:00:00,What matters most?,Brand
+859,West,18-25,2024-02-05 18:00:00,What matters most?,Product A
+860,North,36-50,2024-02-05 19:00:00,What matters most?,Quality
+861,South,36-50,2024-02-05 20:00:00,What matters most?,Brand
+862,East,50+,2024-02-05 21:00:00,What matters most?,Product C
+863,West,36-50,2024-02-05 22:00:00,What matters most?,Product C
+864,West,36-50,2024-02-05 23:00:00,What matters most?,Brand
+865,South,26-35,2024-02-06 00:00:00,What matters most?,Product C
+866,East,36-50,2024-02-06 01:00:00,What matters most?,Product B
+867,East,50+,2024-02-06 02:00:00,What matters most?,Product B
+868,West,26-35,2024-02-06 03:00:00,What matters most?,Price
+869,North,50+,2024-02-06 04:00:00,What matters most?,Price
+870,West,36-50,2024-02-06 05:00:00,What matters most?,Price
+871,East,50+,2024-02-06 06:00:00,What matters most?,Product C
+872,South,26-35,2024-02-06 07:00:00,What matters most?,Product B
+873,West,18-25,2024-02-06 08:00:00,What matters most?,Product A
+874,East,50+,2024-02-06 09:00:00,What matters most?,Product B
+875,West,50+,2024-02-06 10:00:00,What matters most?,Brand
+876,North,26-35,2024-02-06 11:00:00,What matters most?,Product B
+877,West,26-35,2024-02-06 12:00:00,What matters most?,Brand
+878,West,50+,2024-02-06 13:00:00,What matters most?,Price
+879,East,36-50,2024-02-06 14:00:00,What matters most?,Price
+880,East,50+,2024-02-06 15:00:00,What matters most?,Product C
+881,East,26-35,2024-02-06 16:00:00,What matters most?,Price
+882,West,18-25,2024-02-06 17:00:00,What matters most?,Product A
+883,North,18-25,2024-02-06 18:00:00,What matters most?,Quality
+884,South,36-50,2024-02-06 19:00:00,What matters most?,Quality
+885,South,50+,2024-02-06 20:00:00,What matters most?,Product A
+886,East,18-25,2024-02-06 21:00:00,What matters most?,Brand
+887,East,50+,2024-02-06 22:00:00,What matters most?,Product A
+888,West,26-35,2024-02-06 23:00:00,What matters most?,Product A
+889,South,18-25,2024-02-07 00:00:00,What matters most?,Quality
+890,East,36-50,2024-02-07 01:00:00,What matters most?,Product C
+891,North,26-35,2024-02-07 02:00:00,What matters most?,Quality
+892,North,36-50,2024-02-07 03:00:00,What matters most?,Product A
+893,East,26-35,2024-02-07 04:00:00,What matters most?,Product C
+894,East,18-25,2024-02-07 05:00:00,What matters most?,Brand
+895,South,36-50,2024-02-07 06:00:00,What matters most?,Product B
+896,South,36-50,2024-02-07 07:00:00,What matters most?,Product C
+897,West,26-35,2024-02-07 08:00:00,What matters most?,Product C
+898,South,36-50,2024-02-07 09:00:00,What matters most?,Product A
+899,North,26-35,2024-02-07 10:00:00,What matters most?,Product B
+900,North,26-35,2024-02-07 11:00:00,What matters most?,Brand
+901,East,26-35,2024-02-07 12:00:00,What matters most?,Quality
+902,South,26-35,2024-02-07 13:00:00,What matters most?,Product A
+903,West,18-25,2024-02-07 14:00:00,What matters most?,Quality
+904,North,26-35,2024-02-07 15:00:00,What matters most?,Quality
+905,North,50+,2024-02-07 16:00:00,What matters most?,Quality
+906,West,36-50,2024-02-07 17:00:00,What matters most?,Quality
+907,West,50+,2024-02-07 18:00:00,What matters most?,Brand
+908,North,18-25,2024-02-07 19:00:00,What matters most?,Product A
+909,North,50+,2024-02-07 20:00:00,What matters most?,Product A
+910,West,36-50,2024-02-07 21:00:00,What matters most?,Price
+911,North,50+,2024-02-07 22:00:00,What matters most?,Price
+912,East,18-25,2024-02-07 23:00:00,What matters most?,Product A
+913,East,26-35,2024-02-08 00:00:00,What matters most?,Quality
+914,West,50+,2024-02-08 01:00:00,What matters most?,Product B
+915,South,18-25,2024-02-08 02:00:00,What matters most?,Product A
+916,West,18-25,2024-02-08 03:00:00,What matters most?,Quality
+917,West,36-50,2024-02-08 04:00:00,What matters most?,Product C
+918,South,36-50,2024-02-08 05:00:00,What matters most?,Product C
+919,South,50+,2024-02-08 06:00:00,What matters most?,Price
+920,South,26-35,2024-02-08 07:00:00,What matters most?,Quality
+921,East,18-25,2024-02-08 08:00:00,What matters most?,Brand
+922,North,50+,2024-02-08 09:00:00,What matters most?,Product C
+923,East,18-25,2024-02-08 10:00:00,What matters most?,Brand
+924,North,18-25,2024-02-08 11:00:00,What matters most?,Product A
+925,East,26-35,2024-02-08 12:00:00,What matters most?,Price
+926,North,26-35,2024-02-08 13:00:00,What matters most?,Product B
+927,East,50+,2024-02-08 14:00:00,What matters most?,Product A
+928,South,26-35,2024-02-08 15:00:00,What matters most?,Brand
+929,West,26-35,2024-02-08 16:00:00,What matters most?,Price
+930,East,50+,2024-02-08 17:00:00,What matters most?,Price
+931,North,26-35,2024-02-08 18:00:00,What matters most?,Brand
+932,South,36-50,2024-02-08 19:00:00,What matters most?,Brand
+933,East,18-25,2024-02-08 20:00:00,What matters most?,Product A
+934,East,18-25,2024-02-08 21:00:00,What matters most?,Product A
+935,South,18-25,2024-02-08 22:00:00,What matters most?,Product A
+936,East,18-25,2024-02-08 23:00:00,What matters most?,Brand
+937,West,50+,2024-02-09 00:00:00,What matters most?,Product A
+938,East,18-25,2024-02-09 01:00:00,What matters most?,Quality
+939,West,18-25,2024-02-09 02:00:00,What matters most?,Quality
+940,West,18-25,2024-02-09 03:00:00,What matters most?,Quality
+941,South,18-25,2024-02-09 04:00:00,What matters most?,Quality
+942,East,36-50,2024-02-09 05:00:00,What matters most?,Brand
+943,South,18-25,2024-02-09 06:00:00,What matters most?,Product A
+944,East,36-50,2024-02-09 07:00:00,What matters most?,Product C
+945,East,50+,2024-02-09 08:00:00,What matters most?,Product A
+946,North,26-35,2024-02-09 09:00:00,What matters most?,Brand
+947,East,18-25,2024-02-09 10:00:00,What matters most?,Product A
+948,South,26-35,2024-02-09 11:00:00,What matters most?,Price
+949,West,26-35,2024-02-09 12:00:00,What matters most?,Quality
+950,East,50+,2024-02-09 13:00:00,What matters most?,Quality
+951,North,26-35,2024-02-09 14:00:00,What matters most?,Product B
+952,South,36-50,2024-02-09 15:00:00,What matters most?,Price
+953,East,26-35,2024-02-09 16:00:00,What matters most?,Product A
+954,South,26-35,2024-02-09 17:00:00,What matters most?,Brand
+955,North,26-35,2024-02-09 18:00:00,What matters most?,Price
+956,North,18-25,2024-02-09 19:00:00,What matters most?,Product A
+957,South,18-25,2024-02-09 20:00:00,What matters most?,Quality
+958,East,36-50,2024-02-09 21:00:00,What matters most?,Product B
+959,West,36-50,2024-02-09 22:00:00,What matters most?,Brand
+960,North,18-25,2024-02-09 23:00:00,What matters most?,Product A
+961,East,36-50,2024-02-10 00:00:00,What matters most?,Product B
+962,East,18-25,2024-02-10 01:00:00,What matters most?,Product A
+963,West,50+,2024-02-10 02:00:00,What matters most?,Product A
+964,North,26-35,2024-02-10 03:00:00,What matters most?,Brand
+965,North,26-35,2024-02-10 04:00:00,What matters most?,Price
+966,East,36-50,2024-02-10 05:00:00,What matters most?,Product A
+967,East,18-25,2024-02-10 06:00:00,What matters most?,Brand
+968,West,18-25,2024-02-10 07:00:00,What matters most?,Brand
+969,West,36-50,2024-02-10 08:00:00,What matters most?,Price
+970,North,18-25,2024-02-10 09:00:00,What matters most?,Product A
+971,South,50+,2024-02-10 10:00:00,What matters most?,Product A
+972,North,26-35,2024-02-10 11:00:00,What matters most?,Brand
+973,East,36-50,2024-02-10 12:00:00,What matters most?,Brand
+974,North,36-50,2024-02-10 13:00:00,What matters most?,Product A
+975,South,18-25,2024-02-10 14:00:00,What matters most?,Brand
+976,West,36-50,2024-02-10 15:00:00,What matters most?,Quality
+977,South,50+,2024-02-10 16:00:00,What matters most?,Price
+978,South,18-25,2024-02-10 17:00:00,What matters most?,Brand
+979,South,18-25,2024-02-10 18:00:00,What matters most?,Product A
+980,West,18-25,2024-02-10 19:00:00,What matters most?,Product A
+981,South,18-25,2024-02-10 20:00:00,What matters most?,Product A
+982,South,50+,2024-02-10 21:00:00,What matters most?,Brand
+983,South,18-25,2024-02-10 22:00:00,What matters most?,Product A
+984,East,36-50,2024-02-10 23:00:00,What matters most?,Product C
+985,South,50+,2024-02-11 00:00:00,What matters most?,Brand
+986,West,26-35,2024-02-11 01:00:00,What matters most?,Product A
+987,South,26-35,2024-02-11 02:00:00,What matters most?,Price
+988,South,36-50,2024-02-11 03:00:00,What matters most?,Product A
+989,West,36-50,2024-02-11 04:00:00,What matters most?,Price
+990,South,50+,2024-02-11 05:00:00,What matters most?,Product B
+991,West,26-35,2024-02-11 06:00:00,What matters most?,Quality
+992,South,26-35,2024-02-11 07:00:00,What matters most?,Product B
+993,West,26-35,2024-02-11 08:00:00,What matters most?,Product B
+994,South,26-35,2024-02-11 09:00:00,What matters most?,Product A
+995,South,26-35,2024-02-11 10:00:00,What matters most?,Quality
+996,East,18-25,2024-02-11 11:00:00,What matters most?,Quality
+997,East,36-50,2024-02-11 12:00:00,What matters most?,Price
+998,South,18-25,2024-02-11 13:00:00,What matters most?,Quality
+999,South,26-35,2024-02-11 14:00:00,What matters most?,Brand
+1000,North,50+,2024-02-11 15:00:00,What matters most?,Product C
+1001,West,50+,2024-02-11 16:00:00,What matters most?,Product C
+1002,North,26-35,2024-02-11 17:00:00,What matters most?,Price
+1003,East,26-35,2024-02-11 18:00:00,What matters most?,Product A
+1004,East,50+,2024-02-11 19:00:00,What matters most?,Product B
+1005,East,18-25,2024-02-11 20:00:00,What matters most?,Product A
+1006,East,18-25,2024-02-11 21:00:00,What matters most?,Brand
+1007,South,26-35,2024-02-11 22:00:00,What matters most?,Quality
+1008,East,18-25,2024-02-11 23:00:00,What matters most?,Product A
+1009,South,50+,2024-02-12 00:00:00,What matters most?,Product A
+1010,South,18-25,2024-02-12 01:00:00,What matters most?,Product A
+1011,East,26-35,2024-02-12 02:00:00,What matters most?,Brand
+1012,East,50+,2024-02-12 03:00:00,What matters most?,Product A
+1013,West,18-25,2024-02-12 04:00:00,What matters most?,Brand
+1014,North,36-50,2024-02-12 05:00:00,What matters most?,Product A
+1015,East,50+,2024-02-12 06:00:00,What matters most?,Product A
+1016,West,50+,2024-02-12 07:00:00,What matters most?,Product B
+1017,West,36-50,2024-02-12 08:00:00,What matters most?,Product A
+1018,North,36-50,2024-02-12 09:00:00,What matters most?,Product C
+1019,South,50+,2024-02-12 10:00:00,What matters most?,Product C
+1020,East,36-50,2024-02-12 11:00:00,What matters most?,Price
+1021,North,26-35,2024-02-12 12:00:00,What matters most?,Product A
+1022,East,26-35,2024-02-12 13:00:00,What matters most?,Product B
+1023,West,26-35,2024-02-12 14:00:00,What matters most?,Product A
+1024,West,50+,2024-02-12 15:00:00,What matters most?,Brand
+1025,South,36-50,2024-02-12 16:00:00,What matters most?,Brand
+1026,West,36-50,2024-02-12 17:00:00,What matters most?,Product B
+1027,West,18-25,2024-02-12 18:00:00,What matters most?,Quality
+1028,North,18-25,2024-02-12 19:00:00,What matters most?,Product A
+1029,East,36-50,2024-02-12 20:00:00,What matters most?,Product C
+1030,East,36-50,2024-02-12 21:00:00,What matters most?,Product C
+1031,North,36-50,2024-02-12 22:00:00,What matters most?,Quality
+1032,South,50+,2024-02-12 23:00:00,What matters most?,Product B
+1033,East,36-50,2024-02-13 00:00:00,What matters most?,Product A
+1034,West,18-25,2024-02-13 01:00:00,What matters most?,Product A
+1035,East,50+,2024-02-13 02:00:00,What matters most?,Quality
+1036,West,36-50,2024-02-13 03:00:00,What matters most?,Product C
+1037,South,18-25,2024-02-13 04:00:00,What matters most?,Quality
+1038,North,50+,2024-02-13 05:00:00,What matters most?,Product B
+1039,East,36-50,2024-02-13 06:00:00,What matters most?,Product C
+1040,North,36-50,2024-02-13 07:00:00,What matters most?,Quality
+1041,East,36-50,2024-02-13 08:00:00,What matters most?,Product C
+1042,West,50+,2024-02-13 09:00:00,What matters most?,Price
+1043,North,18-25,2024-02-13 10:00:00,What matters most?,Quality
+1044,East,18-25,2024-02-13 11:00:00,What matters most?,Brand
+1045,West,26-35,2024-02-13 12:00:00,What matters most?,Quality
+1046,North,36-50,2024-02-13 13:00:00,What matters most?,Brand
+1047,North,26-35,2024-02-13 14:00:00,What matters most?,Price
+1048,East,26-35,2024-02-13 15:00:00,What matters most?,Brand
+1049,East,18-25,2024-02-13 16:00:00,What matters most?,Quality
+1050,East,50+,2024-02-13 17:00:00,What matters most?,Price
+1051,West,50+,2024-02-13 18:00:00,What matters most?,Product A
+1052,East,18-25,2024-02-13 19:00:00,What matters most?,Quality
+1053,North,50+,2024-02-13 20:00:00,What matters most?,Product A
+1054,North,26-35,2024-02-13 21:00:00,What matters most?,Product B
+1055,East,36-50,2024-02-13 22:00:00,What matters most?,Brand
+1056,East,18-25,2024-02-13 23:00:00,What matters most?,Quality
+1057,South,36-50,2024-02-14 00:00:00,What matters most?,Product A
+1058,North,50+,2024-02-14 01:00:00,What matters most?,Quality
+1059,West,36-50,2024-02-14 02:00:00,What matters most?,Product A
+1060,South,50+,2024-02-14 03:00:00,What matters most?,Quality
+1061,East,50+,2024-02-14 04:00:00,What matters most?,Product C
+1062,East,26-35,2024-02-14 05:00:00,What matters most?,Price
+1063,North,50+,2024-02-14 06:00:00,What matters most?,Product A
+1064,East,26-35,2024-02-14 07:00:00,What matters most?,Product A
+1065,West,26-35,2024-02-14 08:00:00,What matters most?,Price
+1066,North,26-35,2024-02-14 09:00:00,What matters most?,Product A
+1067,East,18-25,2024-02-14 10:00:00,What matters most?,Brand
+1068,North,18-25,2024-02-14 11:00:00,What matters most?,Quality
+1069,East,50+,2024-02-14 12:00:00,What matters most?,Brand
+1070,East,26-35,2024-02-14 13:00:00,What matters most?,Product C
+1071,East,18-25,2024-02-14 14:00:00,What matters most?,Quality
+1072,West,26-35,2024-02-14 15:00:00,What matters most?,Quality
+1073,West,36-50,2024-02-14 16:00:00,What matters most?,Brand
+1074,North,36-50,2024-02-14 17:00:00,What matters most?,Product C
+1075,East,36-50,2024-02-14 18:00:00,What matters most?,Price
+1076,East,50+,2024-02-14 19:00:00,What matters most?,Quality
+1077,West,26-35,2024-02-14 20:00:00,What matters most?,Product B
+1078,East,36-50,2024-02-14 21:00:00,What matters most?,Product C
+1079,West,18-25,2024-02-14 22:00:00,What matters most?,Brand
+1080,East,36-50,2024-02-14 23:00:00,What matters most?,Price
+1081,North,36-50,2024-02-15 00:00:00,What matters most?,Price
+1082,East,36-50,2024-02-15 01:00:00,What matters most?,Quality
+1083,East,50+,2024-02-15 02:00:00,What matters most?,Product A
+1084,South,18-25,2024-02-15 03:00:00,What matters most?,Quality
+1085,West,26-35,2024-02-15 04:00:00,What matters most?,Product C
+1086,East,18-25,2024-02-15 05:00:00,What matters most?,Quality
+1087,East,26-35,2024-02-15 06:00:00,What matters most?,Brand
+1088,South,50+,2024-02-15 07:00:00,What matters most?,Product B
+1089,South,50+,2024-02-15 08:00:00,What matters most?,Product A
+1090,West,50+,2024-02-15 09:00:00,What matters most?,Product B
+1091,South,50+,2024-02-15 10:00:00,What matters most?,Product A
+1092,North,26-35,2024-02-15 11:00:00,What matters most?,Brand
+1093,South,36-50,2024-02-15 12:00:00,What matters most?,Price
+1094,North,26-35,2024-02-15 13:00:00,What matters most?,Brand
+1095,West,18-25,2024-02-15 14:00:00,What matters most?,Brand
+1096,West,50+,2024-02-15 15:00:00,What matters most?,Price
+1097,West,50+,2024-02-15 16:00:00,What matters most?,Product B
+1098,West,18-25,2024-02-15 17:00:00,What matters most?,Product A
+1099,West,26-35,2024-02-15 18:00:00,What matters most?,Brand
+1100,North,36-50,2024-02-15 19:00:00,What matters most?,Product A
+1101,North,36-50,2024-02-15 20:00:00,What matters most?,Brand
+1102,West,18-25,2024-02-15 21:00:00,What matters most?,Brand
+1103,South,36-50,2024-02-15 22:00:00,What matters most?,Price
+1104,East,26-35,2024-02-15 23:00:00,What matters most?,Product B
+1105,West,26-35,2024-02-16 00:00:00,What matters most?,Quality
+1106,South,18-25,2024-02-16 01:00:00,What matters most?,Quality
+1107,East,26-35,2024-02-16 02:00:00,What matters most?,Product A
+1108,West,50+,2024-02-16 03:00:00,What matters most?,Product B
+1109,West,18-25,2024-02-16 04:00:00,What matters most?,Quality
+1110,North,26-35,2024-02-16 05:00:00,What matters most?,Product A
+1111,East,18-25,2024-02-16 06:00:00,What matters most?,Quality
+1112,East,36-50,2024-02-16 07:00:00,What matters most?,Product A
+1113,South,26-35,2024-02-16 08:00:00,What matters most?,Quality
+1114,North,50+,2024-02-16 09:00:00,What matters most?,Price
+1115,North,26-35,2024-02-16 10:00:00,What matters most?,Product B
+1116,North,18-25,2024-02-16 11:00:00,What matters most?,Brand
+1117,North,18-25,2024-02-16 12:00:00,What matters most?,Quality
+1118,East,26-35,2024-02-16 13:00:00,What matters most?,Brand
+1119,East,50+,2024-02-16 14:00:00,What matters most?,Product A
+1120,West,50+,2024-02-16 15:00:00,What matters most?,Product C
+1121,West,50+,2024-02-16 16:00:00,What matters most?,Price
+1122,North,18-25,2024-02-16 17:00:00,What matters most?,Quality
+1123,North,26-35,2024-02-16 18:00:00,What matters most?,Brand
+1124,North,36-50,2024-02-16 19:00:00,What matters most?,Quality
+1125,West,18-25,2024-02-16 20:00:00,What matters most?,Brand
+1126,South,50+,2024-02-16 21:00:00,What matters most?,Quality
+1127,South,26-35,2024-02-16 22:00:00,What matters most?,Price
+1128,West,50+,2024-02-16 23:00:00,What matters most?,Quality
+1129,West,36-50,2024-02-17 00:00:00,What matters most?,Price
+1130,West,50+,2024-02-17 01:00:00,What matters most?,Quality
+1131,West,50+,2024-02-17 02:00:00,What matters most?,Brand
+1132,West,36-50,2024-02-17 03:00:00,What matters most?,Product B
+1133,West,26-35,2024-02-17 04:00:00,What matters most?,Brand
+1134,North,18-25,2024-02-17 05:00:00,What matters most?,Product A
+1135,North,26-35,2024-02-17 06:00:00,What matters most?,Product B
+1136,North,36-50,2024-02-17 07:00:00,What matters most?,Product B
+1137,North,50+,2024-02-17 08:00:00,What matters most?,Product A
+1138,West,26-35,2024-02-17 09:00:00,What matters most?,Product A
+1139,South,18-25,2024-02-17 10:00:00,What matters most?,Product A
+1140,East,36-50,2024-02-17 11:00:00,What matters most?,Brand
+1141,West,26-35,2024-02-17 12:00:00,What matters most?,Price
+1142,East,18-25,2024-02-17 13:00:00,What matters most?,Quality
+1143,South,36-50,2024-02-17 14:00:00,What matters most?,Product A
+1144,North,18-25,2024-02-17 15:00:00,What matters most?,Brand
+1145,South,36-50,2024-02-17 16:00:00,What matters most?,Product C
+1146,West,50+,2024-02-17 17:00:00,What matters most?,Product A
+1147,North,26-35,2024-02-17 18:00:00,What matters most?,Price
+1148,West,18-25,2024-02-17 19:00:00,What matters most?,Quality
+1149,North,36-50,2024-02-17 20:00:00,What matters most?,Product C
+1150,East,18-25,2024-02-17 21:00:00,What matters most?,Brand
+1151,East,18-25,2024-02-17 22:00:00,What matters most?,Brand
+1152,East,26-35,2024-02-17 23:00:00,What matters most?,Price
+1153,South,50+,2024-02-18 00:00:00,What matters most?,Quality
+1154,West,18-25,2024-02-18 01:00:00,What matters most?,Product A
+1155,South,36-50,2024-02-18 02:00:00,What matters most?,Product A
+1156,East,36-50,2024-02-18 03:00:00,What matters most?,Product A
+1157,West,50+,2024-02-18 04:00:00,What matters most?,Price
+1158,East,36-50,2024-02-18 05:00:00,What matters most?,Brand
+1159,South,50+,2024-02-18 06:00:00,What matters most?,Product C
+1160,South,36-50,2024-02-18 07:00:00,What matters most?,Price
+1161,South,26-35,2024-02-18 08:00:00,What matters most?,Quality
+1162,East,18-25,2024-02-18 09:00:00,What matters most?,Product A
+1163,West,26-35,2024-02-18 10:00:00,What matters most?,Brand
+1164,West,18-25,2024-02-18 11:00:00,What matters most?,Brand
+1165,East,18-25,2024-02-18 12:00:00,What matters most?,Quality
+1166,West,18-25,2024-02-18 13:00:00,What matters most?,Product A
+1167,East,26-35,2024-02-18 14:00:00,What matters most?,Product B
+1168,West,18-25,2024-02-18 15:00:00,What matters most?,Quality
+1169,North,26-35,2024-02-18 16:00:00,What matters most?,Product B
+1170,North,50+,2024-02-18 17:00:00,What matters most?,Product C
+1171,South,36-50,2024-02-18 18:00:00,What matters most?,Product C
+1172,North,36-50,2024-02-18 19:00:00,What matters most?,Product C
+1173,North,18-25,2024-02-18 20:00:00,What matters most?,Product A
+1174,North,26-35,2024-02-18 21:00:00,What matters most?,Product C
+1175,East,36-50,2024-02-18 22:00:00,What matters most?,Quality
+1176,North,26-35,2024-02-18 23:00:00,What matters most?,Product C
+1177,North,26-35,2024-02-19 00:00:00,What matters most?,Quality
+1178,South,18-25,2024-02-19 01:00:00,What matters most?,Product A
+1179,North,36-50,2024-02-19 02:00:00,What matters most?,Product B
+1180,North,18-25,2024-02-19 03:00:00,What matters most?,Quality
+1181,West,18-25,2024-02-19 04:00:00,What matters most?,Product A
+1182,South,36-50,2024-02-19 05:00:00,What matters most?,Product C
+1183,South,36-50,2024-02-19 06:00:00,What matters most?,Product C
+1184,South,50+,2024-02-19 07:00:00,What matters most?,Product B
+1185,South,50+,2024-02-19 08:00:00,What matters most?,Product A
+1186,South,26-35,2024-02-19 09:00:00,What matters most?,Product B
+1187,South,36-50,2024-02-19 10:00:00,What matters most?,Brand
+1188,East,50+,2024-02-19 11:00:00,What matters most?,Product A
+1189,North,26-35,2024-02-19 12:00:00,What matters most?,Price
+1190,South,26-35,2024-02-19 13:00:00,What matters most?,Price
+1191,North,26-35,2024-02-19 14:00:00,What matters most?,Brand
+1192,North,50+,2024-02-19 15:00:00,What matters most?,Product B
+1193,East,36-50,2024-02-19 16:00:00,What matters most?,Quality
+1194,South,18-25,2024-02-19 17:00:00,What matters most?,Product A
+1195,West,26-35,2024-02-19 18:00:00,What matters most?,Product A
+1196,East,50+,2024-02-19 19:00:00,What matters most?,Product A
+1197,West,50+,2024-02-19 20:00:00,What matters most?,Product C
+1198,North,18-25,2024-02-19 21:00:00,What matters most?,Quality
+1199,North,18-25,2024-02-19 22:00:00,What matters most?,Product A
+1200,East,50+,2024-02-19 23:00:00,What matters most?,Brand
+1201,East,36-50,2024-02-20 00:00:00,What matters most?,Product A
+1202,West,18-25,2024-02-20 01:00:00,What matters most?,Product A
+1203,South,50+,2024-02-20 02:00:00,What matters most?,Quality
+1204,West,18-25,2024-02-20 03:00:00,What matters most?,Product A
+1205,East,36-50,2024-02-20 04:00:00,What matters most?,Price
+1206,West,26-35,2024-02-20 05:00:00,What matters most?,Product A
+1207,East,18-25,2024-02-20 06:00:00,What matters most?,Quality
+1208,West,36-50,2024-02-20 07:00:00,What matters most?,Product B
+1209,East,50+,2024-02-20 08:00:00,What matters most?,Price
+1210,East,18-25,2024-02-20 09:00:00,What matters most?,Brand
+1211,East,18-25,2024-02-20 10:00:00,What matters most?,Quality
+1212,South,50+,2024-02-20 11:00:00,What matters most?,Product C
+1213,West,26-35,2024-02-20 12:00:00,What matters most?,Product C
+1214,West,50+,2024-02-20 13:00:00,What matters most?,Quality
+1215,West,18-25,2024-02-20 14:00:00,What matters most?,Brand
+1216,East,50+,2024-02-20 15:00:00,What matters most?,Product C
+1217,West,36-50,2024-02-20 16:00:00,What matters most?,Product A
+1218,West,50+,2024-02-20 17:00:00,What matters most?,Product A
+1219,East,18-25,2024-02-20 18:00:00,What matters most?,Product A
+1220,North,50+,2024-02-20 19:00:00,What matters most?,Product B
+1221,East,26-35,2024-02-20 20:00:00,What matters most?,Brand
+1222,West,50+,2024-02-20 21:00:00,What matters most?,Product B
+1223,East,26-35,2024-02-20 22:00:00,What matters most?,Quality
+1224,North,36-50,2024-02-20 23:00:00,What matters most?,Price
+1225,East,26-35,2024-02-21 00:00:00,What matters most?,Brand
+1226,West,50+,2024-02-21 01:00:00,What matters most?,Brand
+1227,North,18-25,2024-02-21 02:00:00,What matters most?,Brand
+1228,South,26-35,2024-02-21 03:00:00,What matters most?,Quality
+1229,West,36-50,2024-02-21 04:00:00,What matters most?,Quality
+1230,North,26-35,2024-02-21 05:00:00,What matters most?,Product B
+1231,North,26-35,2024-02-21 06:00:00,What matters most?,Quality
+1232,South,26-35,2024-02-21 07:00:00,What matters most?,Product C
+1233,East,36-50,2024-02-21 08:00:00,What matters most?,Product A
+1234,East,50+,2024-02-21 09:00:00,What matters most?,Product C
+1235,West,26-35,2024-02-21 10:00:00,What matters most?,Price
+1236,South,26-35,2024-02-21 11:00:00,What matters most?,Brand
+1237,East,18-25,2024-02-21 12:00:00,What matters most?,Quality
+1238,South,36-50,2024-02-21 13:00:00,What matters most?,Brand
+1239,East,26-35,2024-02-21 14:00:00,What matters most?,Product A
+1240,North,36-50,2024-02-21 15:00:00,What matters most?,Quality
+1241,East,26-35,2024-02-21 16:00:00,What matters most?,Product C
+1242,South,50+,2024-02-21 17:00:00,What matters most?,Product B
+1243,North,50+,2024-02-21 18:00:00,What matters most?,Product C
+1244,North,26-35,2024-02-21 19:00:00,What matters most?,Product A
+1245,North,50+,2024-02-21 20:00:00,What matters most?,Price
+1246,South,26-35,2024-02-21 21:00:00,What matters most?,Product B
+1247,West,50+,2024-02-21 22:00:00,What matters most?,Quality
+1248,West,18-25,2024-02-21 23:00:00,What matters most?,Quality
+1249,West,18-25,2024-02-22 00:00:00,What matters most?,Product A
+1250,South,18-25,2024-02-22 01:00:00,What matters most?,Brand
+1251,North,36-50,2024-02-22 02:00:00,What matters most?,Product A
+1252,West,36-50,2024-02-22 03:00:00,What matters most?,Quality
+1253,South,18-25,2024-02-22 04:00:00,What matters most?,Product A
+1254,West,36-50,2024-02-22 05:00:00,What matters most?,Product B
+1255,East,50+,2024-02-22 06:00:00,What matters most?,Quality
+1256,West,26-35,2024-02-22 07:00:00,What matters most?,Product A
+1257,West,26-35,2024-02-22 08:00:00,What matters most?,Quality
+1258,North,26-35,2024-02-22 09:00:00,What matters most?,Brand
+1259,South,18-25,2024-02-22 10:00:00,What matters most?,Product A
+1260,North,36-50,2024-02-22 11:00:00,What matters most?,Product B
+1261,North,50+,2024-02-22 12:00:00,What matters most?,Brand
+1262,North,50+,2024-02-22 13:00:00,What matters most?,Price
+1263,North,18-25,2024-02-22 14:00:00,What matters most?,Quality
+1264,North,50+,2024-02-22 15:00:00,What matters most?,Brand
+1265,West,50+,2024-02-22 16:00:00,What matters most?,Product A
+1266,North,50+,2024-02-22 17:00:00,What matters most?,Product B
+1267,North,50+,2024-02-22 18:00:00,What matters most?,Product B
+1268,South,36-50,2024-02-22 19:00:00,What matters most?,Quality
+1269,East,50+,2024-02-22 20:00:00,What matters most?,Product A
+1270,West,26-35,2024-02-22 21:00:00,What matters most?,Price
+1271,West,18-25,2024-02-22 22:00:00,What matters most?,Brand
+1272,West,36-50,2024-02-22 23:00:00,What matters most?,Brand
+1273,North,50+,2024-02-23 00:00:00,What matters most?,Quality
+1274,North,36-50,2024-02-23 01:00:00,What matters most?,Brand
+1275,North,50+,2024-02-23 02:00:00,What matters most?,Price
+1276,South,26-35,2024-02-23 03:00:00,What matters most?,Price
+1277,East,18-25,2024-02-23 04:00:00,What matters most?,Brand
+1278,North,50+,2024-02-23 05:00:00,What matters most?,Price
+1279,East,50+,2024-02-23 06:00:00,What matters most?,Brand
+1280,South,50+,2024-02-23 07:00:00,What matters most?,Product A
+1281,West,50+,2024-02-23 08:00:00,What matters most?,Product A
+1282,North,18-25,2024-02-23 09:00:00,What matters most?,Brand
+1283,East,18-25,2024-02-23 10:00:00,What matters most?,Brand
+1284,East,26-35,2024-02-23 11:00:00,What matters most?,Brand
+1285,North,18-25,2024-02-23 12:00:00,What matters most?,Product A
+1286,West,50+,2024-02-23 13:00:00,What matters most?,Price
+1287,West,26-35,2024-02-23 14:00:00,What matters most?,Brand
+1288,West,26-35,2024-02-23 15:00:00,What matters most?,Quality
+1289,South,26-35,2024-02-23 16:00:00,What matters most?,Product C
+1290,East,50+,2024-02-23 17:00:00,What matters most?,Price
+1291,East,36-50,2024-02-23 18:00:00,What matters most?,Quality
+1292,East,50+,2024-02-23 19:00:00,What matters most?,Product B
+1293,South,18-25,2024-02-23 20:00:00,What matters most?,Product A
+1294,East,18-25,2024-02-23 21:00:00,What matters most?,Quality
+1295,South,50+,2024-02-23 22:00:00,What matters most?,Product A
+1296,West,50+,2024-02-23 23:00:00,What matters most?,Product B
+1297,North,26-35,2024-02-24 00:00:00,What matters most?,Brand
+1298,East,50+,2024-02-24 01:00:00,What matters most?,Quality
+1299,East,26-35,2024-02-24 02:00:00,What matters most?,Product A
+1300,West,18-25,2024-02-24 03:00:00,What matters most?,Product A
+1301,North,26-35,2024-02-24 04:00:00,What matters most?,Quality
+1302,South,50+,2024-02-24 05:00:00,What matters most?,Price
+1303,North,18-25,2024-02-24 06:00:00,What matters most?,Product A
+1304,West,36-50,2024-02-24 07:00:00,What matters most?,Quality
+1305,West,26-35,2024-02-24 08:00:00,What matters most?,Product B
+1306,North,18-25,2024-02-24 09:00:00,What matters most?,Quality
+1307,South,26-35,2024-02-24 10:00:00,What matters most?,Product A
+1308,South,18-25,2024-02-24 11:00:00,What matters most?,Quality
+1309,East,18-25,2024-02-24 12:00:00,What matters most?,Quality
+1310,South,26-35,2024-02-24 13:00:00,What matters most?,Brand
+1311,North,36-50,2024-02-24 14:00:00,What matters most?,Price
+1312,West,18-25,2024-02-24 15:00:00,What matters most?,Product A
+1313,East,18-25,2024-02-24 16:00:00,What matters most?,Product A
+1314,East,18-25,2024-02-24 17:00:00,What matters most?,Quality
+1315,West,36-50,2024-02-24 18:00:00,What matters most?,Price
+1316,South,36-50,2024-02-24 19:00:00,What matters most?,Price
+1317,West,50+,2024-02-24 20:00:00,What matters most?,Product C
+1318,South,26-35,2024-02-24 21:00:00,What matters most?,Quality
+1319,West,36-50,2024-02-24 22:00:00,What matters most?,Product B
+1320,North,26-35,2024-02-24 23:00:00,What matters most?,Price
+1321,South,50+,2024-02-25 00:00:00,What matters most?,Product B
+1322,North,26-35,2024-02-25 01:00:00,What matters most?,Product A
+1323,East,36-50,2024-02-25 02:00:00,What matters most?,Product B
+1324,West,26-35,2024-02-25 03:00:00,What matters most?,Brand
+1325,East,36-50,2024-02-25 04:00:00,What matters most?,Brand
+1326,East,26-35,2024-02-25 05:00:00,What matters most?,Product B
+1327,East,36-50,2024-02-25 06:00:00,What matters most?,Brand
+1328,East,36-50,2024-02-25 07:00:00,What matters most?,Product A
+1329,West,26-35,2024-02-25 08:00:00,What matters most?,Quality
+1330,East,50+,2024-02-25 09:00:00,What matters most?,Brand
+1331,West,18-25,2024-02-25 10:00:00,What matters most?,Quality
+1332,West,50+,2024-02-25 11:00:00,What matters most?,Product B
+1333,North,26-35,2024-02-25 12:00:00,What matters most?,Product A
+1334,South,50+,2024-02-25 13:00:00,What matters most?,Quality
+1335,South,36-50,2024-02-25 14:00:00,What matters most?,Product B
+1336,West,18-25,2024-02-25 15:00:00,What matters most?,Quality
+1337,North,26-35,2024-02-25 16:00:00,What matters most?,Product C
+1338,West,26-35,2024-02-25 17:00:00,What matters most?,Product A
+1339,West,26-35,2024-02-25 18:00:00,What matters most?,Quality
+1340,West,18-25,2024-02-25 19:00:00,What matters most?,Product A
+1341,North,36-50,2024-02-25 20:00:00,What matters most?,Quality
+1342,South,26-35,2024-02-25 21:00:00,What matters most?,Product A
+1343,North,50+,2024-02-25 22:00:00,What matters most?,Product B
+1344,East,26-35,2024-02-25 23:00:00,What matters most?,Product B
+1345,North,26-35,2024-02-26 00:00:00,What matters most?,Price
+1346,North,26-35,2024-02-26 01:00:00,What matters most?,Brand
+1347,North,26-35,2024-02-26 02:00:00,What matters most?,Product C
+1348,North,36-50,2024-02-26 03:00:00,What matters most?,Product A
+1349,South,50+,2024-02-26 04:00:00,What matters most?,Product C
+1350,East,36-50,2024-02-26 05:00:00,What matters most?,Price
+1351,South,50+,2024-02-26 06:00:00,What matters most?,Brand
+1352,South,26-35,2024-02-26 07:00:00,What matters most?,Product A
+1353,North,18-25,2024-02-26 08:00:00,What matters most?,Product A
+1354,West,36-50,2024-02-26 09:00:00,What matters most?,Brand
+1355,West,18-25,2024-02-26 10:00:00,What matters most?,Brand
+1356,South,36-50,2024-02-26 11:00:00,What matters most?,Price
+1357,South,26-35,2024-02-26 12:00:00,What matters most?,Brand
+1358,North,36-50,2024-02-26 13:00:00,What matters most?,Brand
+1359,South,26-35,2024-02-26 14:00:00,What matters most?,Product B
+1360,North,36-50,2024-02-26 15:00:00,What matters most?,Product A
+1361,West,26-35,2024-02-26 16:00:00,What matters most?,Quality
+1362,West,26-35,2024-02-26 17:00:00,What matters most?,Product B
+1363,East,50+,2024-02-26 18:00:00,What matters most?,Quality
+1364,West,26-35,2024-02-26 19:00:00,What matters most?,Product A
+1365,South,50+,2024-02-26 20:00:00,What matters most?,Brand
+1366,West,26-35,2024-02-26 21:00:00,What matters most?,Quality
+1367,North,18-25,2024-02-26 22:00:00,What matters most?,Product A
+1368,West,26-35,2024-02-26 23:00:00,What matters most?,Price
+1369,East,18-25,2024-02-27 00:00:00,What matters most?,Product A
+1370,West,18-25,2024-02-27 01:00:00,What matters most?,Product A
+1371,North,26-35,2024-02-27 02:00:00,What matters most?,Product B
+1372,North,18-25,2024-02-27 03:00:00,What matters most?,Quality
+1373,South,50+,2024-02-27 04:00:00,What matters most?,Product C
+1374,West,36-50,2024-02-27 05:00:00,What matters most?,Product B
+1375,North,26-35,2024-02-27 06:00:00,What matters most?,Product C
+1376,East,18-25,2024-02-27 07:00:00,What matters most?,Product A
+1377,South,26-35,2024-02-27 08:00:00,What matters most?,Price
+1378,East,50+,2024-02-27 09:00:00,What matters most?,Product B
+1379,West,26-35,2024-02-27 10:00:00,What matters most?,Price
+1380,West,26-35,2024-02-27 11:00:00,What matters most?,Product A
+1381,West,18-25,2024-02-27 12:00:00,What matters most?,Quality
+1382,South,50+,2024-02-27 13:00:00,What matters most?,Product C
+1383,North,36-50,2024-02-27 14:00:00,What matters most?,Product B
+1384,South,36-50,2024-02-27 15:00:00,What matters most?,Price
+1385,East,18-25,2024-02-27 16:00:00,What matters most?,Brand
+1386,South,26-35,2024-02-27 17:00:00,What matters most?,Product C
+1387,East,18-25,2024-02-27 18:00:00,What matters most?,Brand
+1388,South,18-25,2024-02-27 19:00:00,What matters most?,Quality
+1389,North,18-25,2024-02-27 20:00:00,What matters most?,Quality
+1390,East,26-35,2024-02-27 21:00:00,What matters most?,Brand
+1391,West,50+,2024-02-27 22:00:00,What matters most?,Brand
+1392,West,18-25,2024-02-27 23:00:00,What matters most?,Quality
+1393,South,26-35,2024-02-28 00:00:00,What matters most?,Product A
+1394,West,50+,2024-02-28 01:00:00,What matters most?,Product A
+1395,East,18-25,2024-02-28 02:00:00,What matters most?,Product A
+1396,West,36-50,2024-02-28 03:00:00,What matters most?,Product C
+1397,North,50+,2024-02-28 04:00:00,What matters most?,Brand
+1398,North,18-25,2024-02-28 05:00:00,What matters most?,Brand
+1399,South,50+,2024-02-28 06:00:00,What matters most?,Price
+1400,East,50+,2024-02-28 07:00:00,What matters most?,Product B
+1401,North,50+,2024-02-28 08:00:00,What matters most?,Product B
+1402,North,50+,2024-02-28 09:00:00,What matters most?,Quality
+1403,East,50+,2024-02-28 10:00:00,What matters most?,Quality
+1404,West,50+,2024-02-28 11:00:00,What matters most?,Product C
+1405,West,18-25,2024-02-28 12:00:00,What matters most?,Quality
+1406,South,36-50,2024-02-28 13:00:00,What matters most?,Product B
+1407,West,26-35,2024-02-28 14:00:00,What matters most?,Price
+1408,East,50+,2024-02-28 15:00:00,What matters most?,Brand
+1409,North,26-35,2024-02-28 16:00:00,What matters most?,Brand
+1410,West,18-25,2024-02-28 17:00:00,What matters most?,Product A
+1411,South,50+,2024-02-28 18:00:00,What matters most?,Price
+1412,West,36-50,2024-02-28 19:00:00,What matters most?,Product C
+1413,East,26-35,2024-02-28 20:00:00,What matters most?,Brand
+1414,South,50+,2024-02-28 21:00:00,What matters most?,Product C
+1415,West,18-25,2024-02-28 22:00:00,What matters most?,Brand
+1416,South,36-50,2024-02-28 23:00:00,What matters most?,Product C
+1417,East,26-35,2024-02-29 00:00:00,What matters most?,Product B
+1418,North,26-35,2024-02-29 01:00:00,What matters most?,Product C
+1419,East,50+,2024-02-29 02:00:00,What matters most?,Product B
+1420,East,36-50,2024-02-29 03:00:00,What matters most?,Price
+1421,East,36-50,2024-02-29 04:00:00,What matters most?,Brand
+1422,East,36-50,2024-02-29 05:00:00,What matters most?,Quality
+1423,North,36-50,2024-02-29 06:00:00,What matters most?,Quality
+1424,North,18-25,2024-02-29 07:00:00,What matters most?,Product A
+1425,South,36-50,2024-02-29 08:00:00,What matters most?,Quality
+1426,West,26-35,2024-02-29 09:00:00,What matters most?,Product C
+1427,North,26-35,2024-02-29 10:00:00,What matters most?,Price
+1428,North,18-25,2024-02-29 11:00:00,What matters most?,Brand
+1429,West,26-35,2024-02-29 12:00:00,What matters most?,Brand
+1430,North,26-35,2024-02-29 13:00:00,What matters most?,Quality
+1431,East,36-50,2024-02-29 14:00:00,What matters most?,Product C
+1432,East,26-35,2024-02-29 15:00:00,What matters most?,Price
+1433,West,18-25,2024-02-29 16:00:00,What matters most?,Product A
+1434,South,36-50,2024-02-29 17:00:00,What matters most?,Product A
+1435,South,50+,2024-02-29 18:00:00,What matters most?,Product A
+1436,West,36-50,2024-02-29 19:00:00,What matters most?,Price
+1437,West,18-25,2024-02-29 20:00:00,What matters most?,Brand
+1438,East,36-50,2024-02-29 21:00:00,What matters most?,Product B
+1439,South,36-50,2024-02-29 22:00:00,What matters most?,Product B
+1440,North,18-25,2024-02-29 23:00:00,What matters most?,Brand
+1441,East,36-50,2024-03-01 00:00:00,What matters most?,Price
+1442,West,18-25,2024-03-01 01:00:00,What matters most?,Product A
+1443,South,18-25,2024-03-01 02:00:00,What matters most?,Quality
+1444,North,50+,2024-03-01 03:00:00,What matters most?,Brand
+1445,North,26-35,2024-03-01 04:00:00,What matters most?,Product A
+1446,East,26-35,2024-03-01 05:00:00,What matters most?,Price
+1447,South,36-50,2024-03-01 06:00:00,What matters most?,Price
+1448,South,36-50,2024-03-01 07:00:00,What matters most?,Quality
+1449,West,50+,2024-03-01 08:00:00,What matters most?,Brand
+1450,South,50+,2024-03-01 09:00:00,What matters most?,Product C
+1451,South,50+,2024-03-01 10:00:00,What matters most?,Price
+1452,East,18-25,2024-03-01 11:00:00,What matters most?,Brand
+1453,South,50+,2024-03-01 12:00:00,What matters most?,Product B
+1454,North,50+,2024-03-01 13:00:00,What matters most?,Product C
+1455,East,36-50,2024-03-01 14:00:00,What matters most?,Price
+1456,East,50+,2024-03-01 15:00:00,What matters most?,Price
+1457,West,18-25,2024-03-01 16:00:00,What matters most?,Quality
+1458,South,18-25,2024-03-01 17:00:00,What matters most?,Product A
+1459,West,36-50,2024-03-01 18:00:00,What matters most?,Price
+1460,North,50+,2024-03-01 19:00:00,What matters most?,Product B
+1461,East,50+,2024-03-01 20:00:00,What matters most?,Price
+1462,East,18-25,2024-03-01 21:00:00,What matters most?,Quality
+1463,East,50+,2024-03-01 22:00:00,What matters most?,Product C
+1464,North,50+,2024-03-01 23:00:00,What matters most?,Product C
+1465,North,50+,2024-03-02 00:00:00,What matters most?,Product A
+1466,West,26-35,2024-03-02 01:00:00,What matters most?,Product A
+1467,West,36-50,2024-03-02 02:00:00,What matters most?,Product B
+1468,West,26-35,2024-03-02 03:00:00,What matters most?,Brand
+1469,South,36-50,2024-03-02 04:00:00,What matters most?,Price
+1470,East,18-25,2024-03-02 05:00:00,What matters most?,Quality
+1471,East,50+,2024-03-02 06:00:00,What matters most?,Product A
+1472,West,36-50,2024-03-02 07:00:00,What matters most?,Product B
+1473,East,26-35,2024-03-02 08:00:00,What matters most?,Price
+1474,West,50+,2024-03-02 09:00:00,What matters most?,Price
+1475,South,18-25,2024-03-02 10:00:00,What matters most?,Quality
+1476,South,36-50,2024-03-02 11:00:00,What matters most?,Quality
+1477,North,36-50,2024-03-02 12:00:00,What matters most?,Product A
+1478,South,36-50,2024-03-02 13:00:00,What matters most?,Product A
+1479,West,50+,2024-03-02 14:00:00,What matters most?,Quality
+1480,South,26-35,2024-03-02 15:00:00,What matters most?,Price
+1481,North,26-35,2024-03-02 16:00:00,What matters most?,Brand
+1482,East,36-50,2024-03-02 17:00:00,What matters most?,Brand
+1483,West,18-25,2024-03-02 18:00:00,What matters most?,Quality
+1484,East,18-25,2024-03-02 19:00:00,What matters most?,Quality
+1485,North,26-35,2024-03-02 20:00:00,What matters most?,Product C
+1486,North,18-25,2024-03-02 21:00:00,What matters most?,Brand
+1487,North,26-35,2024-03-02 22:00:00,What matters most?,Price
+1488,East,36-50,2024-03-02 23:00:00,What matters most?,Product C
+1489,East,26-35,2024-03-03 00:00:00,What matters most?,Quality
+1490,East,26-35,2024-03-03 01:00:00,What matters most?,Product B
+1491,East,36-50,2024-03-03 02:00:00,What matters most?,Product A
+1492,North,18-25,2024-03-03 03:00:00,What matters most?,Brand
+1493,North,26-35,2024-03-03 04:00:00,What matters most?,Product B
+1494,West,26-35,2024-03-03 05:00:00,What matters most?,Brand
+1495,West,36-50,2024-03-03 06:00:00,What matters most?,Product C
+1496,East,18-25,2024-03-03 07:00:00,What matters most?,Brand
+1497,South,26-35,2024-03-03 08:00:00,What matters most?,Price
+1498,South,36-50,2024-03-03 09:00:00,What matters most?,Price
+1499,North,26-35,2024-03-03 10:00:00,What matters most?,Brand
+1500,North,50+,2024-03-03 11:00:00,What matters most?,Product B
+1501,North,36-50,2024-03-03 12:00:00,What matters most?,Price
+1502,West,18-25,2024-03-03 13:00:00,What matters most?,Product A
+1503,West,18-25,2024-03-03 14:00:00,What matters most?,Quality
+1504,North,18-25,2024-03-03 15:00:00,What matters most?,Brand
+1505,North,18-25,2024-03-03 16:00:00,What matters most?,Product A
+1506,North,26-35,2024-03-03 17:00:00,What matters most?,Product C
+1507,South,26-35,2024-03-03 18:00:00,What matters most?,Brand
+1508,West,18-25,2024-03-03 19:00:00,What matters most?,Brand
+1509,South,18-25,2024-03-03 20:00:00,What matters most?,Brand
+1510,South,18-25,2024-03-03 21:00:00,What matters most?,Quality
+1511,North,26-35,2024-03-03 22:00:00,What matters most?,Brand
+1512,North,18-25,2024-03-03 23:00:00,What matters most?,Product A
+1513,East,18-25,2024-03-04 00:00:00,What matters most?,Quality
+1514,East,50+,2024-03-04 01:00:00,What matters most?,Product A
+1515,South,50+,2024-03-04 02:00:00,What matters most?,Product A
+1516,West,18-25,2024-03-04 03:00:00,What matters most?,Quality
+1517,North,36-50,2024-03-04 04:00:00,What matters most?,Quality
+1518,North,18-25,2024-03-04 05:00:00,What matters most?,Brand
+1519,South,50+,2024-03-04 06:00:00,What matters most?,Brand
+1520,East,36-50,2024-03-04 07:00:00,What matters most?,Price
+1521,West,36-50,2024-03-04 08:00:00,What matters most?,Product B
+1522,East,18-25,2024-03-04 09:00:00,What matters most?,Quality
+1523,East,50+,2024-03-04 10:00:00,What matters most?,Brand
+1524,East,50+,2024-03-04 11:00:00,What matters most?,Quality
+1525,East,36-50,2024-03-04 12:00:00,What matters most?,Brand
+1526,North,18-25,2024-03-04 13:00:00,What matters most?,Product A
+1527,North,26-35,2024-03-04 14:00:00,What matters most?,Quality
+1528,East,26-35,2024-03-04 15:00:00,What matters most?,Product A
+1529,West,50+,2024-03-04 16:00:00,What matters most?,Product A
+1530,South,26-35,2024-03-04 17:00:00,What matters most?,Price
+1531,West,50+,2024-03-04 18:00:00,What matters most?,Price
+1532,West,50+,2024-03-04 19:00:00,What matters most?,Product A
+1533,West,50+,2024-03-04 20:00:00,What matters most?,Product C
+1534,East,26-35,2024-03-04 21:00:00,What matters most?,Product B
+1535,North,50+,2024-03-04 22:00:00,What matters most?,Brand
+1536,West,36-50,2024-03-04 23:00:00,What matters most?,Product B
+1537,East,18-25,2024-03-05 00:00:00,What matters most?,Quality
+1538,West,18-25,2024-03-05 01:00:00,What matters most?,Quality
+1539,West,50+,2024-03-05 02:00:00,What matters most?,Price
+1540,East,18-25,2024-03-05 03:00:00,What matters most?,Quality
+1541,North,26-35,2024-03-05 04:00:00,What matters most?,Price
+1542,North,26-35,2024-03-05 05:00:00,What matters most?,Product B
+1543,South,18-25,2024-03-05 06:00:00,What matters most?,Brand
+1544,East,26-35,2024-03-05 07:00:00,What matters most?,Product A
+1545,South,18-25,2024-03-05 08:00:00,What matters most?,Product A
+1546,South,18-25,2024-03-05 09:00:00,What matters most?,Brand
+1547,South,18-25,2024-03-05 10:00:00,What matters most?,Brand
+1548,North,50+,2024-03-05 11:00:00,What matters most?,Brand
+1549,East,18-25,2024-03-05 12:00:00,What matters most?,Brand
+1550,South,50+,2024-03-05 13:00:00,What matters most?,Product C
+1551,East,18-25,2024-03-05 14:00:00,What matters most?,Brand
+1552,East,18-25,2024-03-05 15:00:00,What matters most?,Brand
+1553,North,18-25,2024-03-05 16:00:00,What matters most?,Product A
+1554,South,26-35,2024-03-05 17:00:00,What matters most?,Product C
+1555,South,50+,2024-03-05 18:00:00,What matters most?,Product B
+1556,East,50+,2024-03-05 19:00:00,What matters most?,Brand
+1557,West,18-25,2024-03-05 20:00:00,What matters most?,Quality
+1558,North,18-25,2024-03-05 21:00:00,What matters most?,Brand
+1559,North,26-35,2024-03-05 22:00:00,What matters most?,Product A
+1560,North,26-35,2024-03-05 23:00:00,What matters most?,Price
+1561,North,26-35,2024-03-06 00:00:00,What matters most?,Product B
+1562,South,50+,2024-03-06 01:00:00,What matters most?,Product A
+1563,South,50+,2024-03-06 02:00:00,What matters most?,Product C
+1564,West,50+,2024-03-06 03:00:00,What matters most?,Product C
+1565,North,18-25,2024-03-06 04:00:00,What matters most?,Brand
+1566,North,50+,2024-03-06 05:00:00,What matters most?,Product C
+1567,East,36-50,2024-03-06 06:00:00,What matters most?,Product B
+1568,South,36-50,2024-03-06 07:00:00,What matters most?,Product A
+1569,North,26-35,2024-03-06 08:00:00,What matters most?,Product B
+1570,West,50+,2024-03-06 09:00:00,What matters most?,Quality
+1571,West,36-50,2024-03-06 10:00:00,What matters most?,Quality
+1572,South,26-35,2024-03-06 11:00:00,What matters most?,Price
+1573,West,50+,2024-03-06 12:00:00,What matters most?,Price
+1574,West,18-25,2024-03-06 13:00:00,What matters most?,Product A
+1575,South,36-50,2024-03-06 14:00:00,What matters most?,Product C
+1576,North,18-25,2024-03-06 15:00:00,What matters most?,Product A
+1577,North,50+,2024-03-06 16:00:00,What matters most?,Quality
+1578,West,36-50,2024-03-06 17:00:00,What matters most?,Price
+1579,West,50+,2024-03-06 18:00:00,What matters most?,Quality
+1580,North,18-25,2024-03-06 19:00:00,What matters most?,Quality
+1581,South,36-50,2024-03-06 20:00:00,What matters most?,Quality
+1582,West,18-25,2024-03-06 21:00:00,What matters most?,Product A
+1583,East,50+,2024-03-06 22:00:00,What matters most?,Product A
+1584,South,50+,2024-03-06 23:00:00,What matters most?,Product C
+1585,West,18-25,2024-03-07 00:00:00,What matters most?,Quality
+1586,West,36-50,2024-03-07 01:00:00,What matters most?,Product B
+1587,East,18-25,2024-03-07 02:00:00,What matters most?,Brand
+1588,East,50+,2024-03-07 03:00:00,What matters most?,Quality
+1589,North,18-25,2024-03-07 04:00:00,What matters most?,Brand
+1590,South,50+,2024-03-07 05:00:00,What matters most?,Price
+1591,South,18-25,2024-03-07 06:00:00,What matters most?,Quality
+1592,North,36-50,2024-03-07 07:00:00,What matters most?,Brand
+1593,South,36-50,2024-03-07 08:00:00,What matters most?,Price
+1594,South,18-25,2024-03-07 09:00:00,What matters most?,Product A
+1595,South,18-25,2024-03-07 10:00:00,What matters most?,Quality
+1596,South,36-50,2024-03-07 11:00:00,What matters most?,Brand
+1597,South,50+,2024-03-07 12:00:00,What matters most?,Quality
+1598,East,36-50,2024-03-07 13:00:00,What matters most?,Quality
+1599,South,50+,2024-03-07 14:00:00,What matters most?,Price
+1600,East,18-25,2024-03-07 15:00:00,What matters most?,Product A
+1601,South,18-25,2024-03-07 16:00:00,What matters most?,Brand
+1602,North,50+,2024-03-07 17:00:00,What matters most?,Product A
+1603,West,18-25,2024-03-07 18:00:00,What matters most?,Product A
+1604,East,50+,2024-03-07 19:00:00,What matters most?,Product C
+1605,South,26-35,2024-03-07 20:00:00,What matters most?,Product C
+1606,North,36-50,2024-03-07 21:00:00,What matters most?,Quality
+1607,West,26-35,2024-03-07 22:00:00,What matters most?,Brand
+1608,East,50+,2024-03-07 23:00:00,What matters most?,Brand
+1609,West,36-50,2024-03-08 00:00:00,What matters most?,Product B
+1610,North,50+,2024-03-08 01:00:00,What matters most?,Product C
+1611,East,36-50,2024-03-08 02:00:00,What matters most?,Product A
+1612,West,36-50,2024-03-08 03:00:00,What matters most?,Brand
+1613,South,36-50,2024-03-08 04:00:00,What matters most?,Price
+1614,East,36-50,2024-03-08 05:00:00,What matters most?,Product C
+1615,West,50+,2024-03-08 06:00:00,What matters most?,Product A
+1616,North,36-50,2024-03-08 07:00:00,What matters most?,Product A
+1617,North,36-50,2024-03-08 08:00:00,What matters most?,Brand
+1618,East,26-35,2024-03-08 09:00:00,What matters most?,Product A
+1619,West,18-25,2024-03-08 10:00:00,What matters most?,Quality
+1620,East,18-25,2024-03-08 11:00:00,What matters most?,Quality
+1621,East,26-35,2024-03-08 12:00:00,What matters most?,Product C
+1622,West,26-35,2024-03-08 13:00:00,What matters most?,Product B
+1623,West,50+,2024-03-08 14:00:00,What matters most?,Quality
+1624,South,50+,2024-03-08 15:00:00,What matters most?,Product C
+1625,West,50+,2024-03-08 16:00:00,What matters most?,Brand
+1626,North,26-35,2024-03-08 17:00:00,What matters most?,Product C
+1627,East,26-35,2024-03-08 18:00:00,What matters most?,Brand
+1628,East,36-50,2024-03-08 19:00:00,What matters most?,Quality
+1629,North,50+,2024-03-08 20:00:00,What matters most?,Price
+1630,West,50+,2024-03-08 21:00:00,What matters most?,Price
+1631,North,50+,2024-03-08 22:00:00,What matters most?,Product C
+1632,North,18-25,2024-03-08 23:00:00,What matters most?,Brand
+1633,South,36-50,2024-03-09 00:00:00,What matters most?,Brand
+1634,North,50+,2024-03-09 01:00:00,What matters most?,Product A
+1635,East,50+,2024-03-09 02:00:00,What matters most?,Brand
+1636,North,50+,2024-03-09 03:00:00,What matters most?,Product A
+1637,East,18-25,2024-03-09 04:00:00,What matters most?,Product A
+1638,East,18-25,2024-03-09 05:00:00,What matters most?,Product A
+1639,East,26-35,2024-03-09 06:00:00,What matters most?,Product A
+1640,West,36-50,2024-03-09 07:00:00,What matters most?,Price
+1641,South,26-35,2024-03-09 08:00:00,What matters most?,Brand
+1642,East,36-50,2024-03-09 09:00:00,What matters most?,Quality
+1643,East,18-25,2024-03-09 10:00:00,What matters most?,Product A
+1644,West,50+,2024-03-09 11:00:00,What matters most?,Quality
+1645,East,26-35,2024-03-09 12:00:00,What matters most?,Product B
+1646,North,50+,2024-03-09 13:00:00,What matters most?,Brand
+1647,North,26-35,2024-03-09 14:00:00,What matters most?,Product C
+1648,South,18-25,2024-03-09 15:00:00,What matters most?,Brand
+1649,East,18-25,2024-03-09 16:00:00,What matters most?,Product A
+1650,West,18-25,2024-03-09 17:00:00,What matters most?,Quality
+1651,North,26-35,2024-03-09 18:00:00,What matters most?,Product C
+1652,West,36-50,2024-03-09 19:00:00,What matters most?,Product A
+1653,West,26-35,2024-03-09 20:00:00,What matters most?,Quality
+1654,North,36-50,2024-03-09 21:00:00,What matters most?,Product C
+1655,West,26-35,2024-03-09 22:00:00,What matters most?,Price
+1656,North,26-35,2024-03-09 23:00:00,What matters most?,Product B
+1657,West,18-25,2024-03-10 00:00:00,What matters most?,Product A
+1658,North,50+,2024-03-10 01:00:00,What matters most?,Price
+1659,East,50+,2024-03-10 02:00:00,What matters most?,Price
+1660,South,36-50,2024-03-10 03:00:00,What matters most?,Product B
+1661,North,50+,2024-03-10 04:00:00,What matters most?,Product A
+1662,North,26-35,2024-03-10 05:00:00,What matters most?,Price
+1663,South,26-35,2024-03-10 06:00:00,What matters most?,Price
+1664,North,18-25,2024-03-10 07:00:00,What matters most?,Brand
+1665,North,18-25,2024-03-10 08:00:00,What matters most?,Product A
+1666,West,50+,2024-03-10 09:00:00,What matters most?,Price
+1667,South,36-50,2024-03-10 10:00:00,What matters most?,Quality
+1668,East,50+,2024-03-10 11:00:00,What matters most?,Product A
+1669,North,50+,2024-03-10 12:00:00,What matters most?,Price
+1670,South,50+,2024-03-10 13:00:00,What matters most?,Product B
+1671,West,50+,2024-03-10 14:00:00,What matters most?,Product C
+1672,East,26-35,2024-03-10 15:00:00,What matters most?,Quality
+1673,South,36-50,2024-03-10 16:00:00,What matters most?,Product C
+1674,East,26-35,2024-03-10 17:00:00,What matters most?,Product C
+1675,East,36-50,2024-03-10 18:00:00,What matters most?,Price
+1676,East,18-25,2024-03-10 19:00:00,What matters most?,Product A
+1677,North,50+,2024-03-10 20:00:00,What matters most?,Quality
+1678,North,26-35,2024-03-10 21:00:00,What matters most?,Brand
+1679,West,36-50,2024-03-10 22:00:00,What matters most?,Product C
+1680,West,18-25,2024-03-10 23:00:00,What matters most?,Quality
+1681,South,18-25,2024-03-11 00:00:00,What matters most?,Product A
+1682,West,50+,2024-03-11 01:00:00,What matters most?,Product A
+1683,East,36-50,2024-03-11 02:00:00,What matters most?,Brand
+1684,East,26-35,2024-03-11 03:00:00,What matters most?,Product B
+1685,North,50+,2024-03-11 04:00:00,What matters most?,Price
+1686,East,26-35,2024-03-11 05:00:00,What matters most?,Product A
+1687,South,18-25,2024-03-11 06:00:00,What matters most?,Quality
+1688,East,26-35,2024-03-11 07:00:00,What matters most?,Product B
+1689,East,26-35,2024-03-11 08:00:00,What matters most?,Brand
+1690,South,50+,2024-03-11 09:00:00,What matters most?,Price
+1691,West,26-35,2024-03-11 10:00:00,What matters most?,Brand
+1692,West,50+,2024-03-11 11:00:00,What matters most?,Quality
+1693,South,18-25,2024-03-11 12:00:00,What matters most?,Quality
+1694,North,50+,2024-03-11 13:00:00,What matters most?,Product A
+1695,East,50+,2024-03-11 14:00:00,What matters most?,Price
+1696,South,36-50,2024-03-11 15:00:00,What matters most?,Brand
+1697,East,26-35,2024-03-11 16:00:00,What matters most?,Price
+1698,North,18-25,2024-03-11 17:00:00,What matters most?,Brand
+1699,East,50+,2024-03-11 18:00:00,What matters most?,Quality
+1700,South,18-25,2024-03-11 19:00:00,What matters most?,Quality
+1701,East,36-50,2024-03-11 20:00:00,What matters most?,Product A
+1702,West,26-35,2024-03-11 21:00:00,What matters most?,Product B
+1703,North,50+,2024-03-11 22:00:00,What matters most?,Price
+1704,North,26-35,2024-03-11 23:00:00,What matters most?,Product B
+1705,North,36-50,2024-03-12 00:00:00,What matters most?,Product A
+1706,South,36-50,2024-03-12 01:00:00,What matters most?,Price
+1707,North,18-25,2024-03-12 02:00:00,What matters most?,Quality
+1708,West,50+,2024-03-12 03:00:00,What matters most?,Product C
+1709,South,18-25,2024-03-12 04:00:00,What matters most?,Brand
+1710,West,36-50,2024-03-12 05:00:00,What matters most?,Brand
+1711,East,26-35,2024-03-12 06:00:00,What matters most?,Quality
+1712,East,18-25,2024-03-12 07:00:00,What matters most?,Quality
+1713,East,18-25,2024-03-12 08:00:00,What matters most?,Brand
+1714,East,26-35,2024-03-12 09:00:00,What matters most?,Quality
+1715,West,18-25,2024-03-12 10:00:00,What matters most?,Product A
+1716,South,26-35,2024-03-12 11:00:00,What matters most?,Product C
+1717,South,50+,2024-03-12 12:00:00,What matters most?,Quality
+1718,North,26-35,2024-03-12 13:00:00,What matters most?,Price
+1719,West,50+,2024-03-12 14:00:00,What matters most?,Brand
+1720,East,26-35,2024-03-12 15:00:00,What matters most?,Quality
+1721,West,36-50,2024-03-12 16:00:00,What matters most?,Product C
+1722,North,36-50,2024-03-12 17:00:00,What matters most?,Quality
+1723,North,50+,2024-03-12 18:00:00,What matters most?,Quality
+1724,West,50+,2024-03-12 19:00:00,What matters most?,Product C
+1725,West,36-50,2024-03-12 20:00:00,What matters most?,Brand
+1726,West,50+,2024-03-12 21:00:00,What matters most?,Product A
+1727,South,26-35,2024-03-12 22:00:00,What matters most?,Brand
+1728,East,26-35,2024-03-12 23:00:00,What matters most?,Product B
+1729,West,36-50,2024-03-13 00:00:00,What matters most?,Product C
+1730,West,18-25,2024-03-13 01:00:00,What matters most?,Brand
+1731,West,26-35,2024-03-13 02:00:00,What matters most?,Quality
+1732,North,50+,2024-03-13 03:00:00,What matters most?,Product C
+1733,North,18-25,2024-03-13 04:00:00,What matters most?,Quality
+1734,South,18-25,2024-03-13 05:00:00,What matters most?,Brand
+1735,East,26-35,2024-03-13 06:00:00,What matters most?,Product C
+1736,South,26-35,2024-03-13 07:00:00,What matters most?,Brand
+1737,East,18-25,2024-03-13 08:00:00,What matters most?,Quality
+1738,North,18-25,2024-03-13 09:00:00,What matters most?,Product A
+1739,North,36-50,2024-03-13 10:00:00,What matters most?,Price
+1740,North,50+,2024-03-13 11:00:00,What matters most?,Price
+1741,South,36-50,2024-03-13 12:00:00,What matters most?,Product B
+1742,West,26-35,2024-03-13 13:00:00,What matters most?,Product C
+1743,West,36-50,2024-03-13 14:00:00,What matters most?,Brand
+1744,North,36-50,2024-03-13 15:00:00,What matters most?,Price
+1745,West,36-50,2024-03-13 16:00:00,What matters most?,Price
+1746,West,36-50,2024-03-13 17:00:00,What matters most?,Product A
+1747,South,50+,2024-03-13 18:00:00,What matters most?,Product A
+1748,East,50+,2024-03-13 19:00:00,What matters most?,Price
+1749,North,18-25,2024-03-13 20:00:00,What matters most?,Brand
+1750,North,26-35,2024-03-13 21:00:00,What matters most?,Product B
+1751,South,36-50,2024-03-13 22:00:00,What matters most?,Price
+1752,South,18-25,2024-03-13 23:00:00,What matters most?,Product A
+1753,West,18-25,2024-03-14 00:00:00,What matters most?,Quality
+1754,North,18-25,2024-03-14 01:00:00,What matters most?,Quality
+1755,East,50+,2024-03-14 02:00:00,What matters most?,Quality
+1756,South,36-50,2024-03-14 03:00:00,What matters most?,Product B
+1757,East,36-50,2024-03-14 04:00:00,What matters most?,Quality
+1758,East,26-35,2024-03-14 05:00:00,What matters most?,Brand
+1759,North,36-50,2024-03-14 06:00:00,What matters most?,Brand
+1760,North,36-50,2024-03-14 07:00:00,What matters most?,Product A
+1761,South,18-25,2024-03-14 08:00:00,What matters most?,Product A
+1762,North,26-35,2024-03-14 09:00:00,What matters most?,Quality
+1763,North,36-50,2024-03-14 10:00:00,What matters most?,Product A
+1764,North,50+,2024-03-14 11:00:00,What matters most?,Quality
+1765,East,36-50,2024-03-14 12:00:00,What matters most?,Product A
+1766,South,18-25,2024-03-14 13:00:00,What matters most?,Brand
+1767,West,50+,2024-03-14 14:00:00,What matters most?,Product B
+1768,East,18-25,2024-03-14 15:00:00,What matters most?,Brand
+1769,North,36-50,2024-03-14 16:00:00,What matters most?,Quality
+1770,East,50+,2024-03-14 17:00:00,What matters most?,Quality
+1771,North,26-35,2024-03-14 18:00:00,What matters most?,Product C
+1772,North,26-35,2024-03-14 19:00:00,What matters most?,Brand
+1773,East,50+,2024-03-14 20:00:00,What matters most?,Quality
+1774,South,50+,2024-03-14 21:00:00,What matters most?,Price
+1775,North,18-25,2024-03-14 22:00:00,What matters most?,Quality
+1776,South,50+,2024-03-14 23:00:00,What matters most?,Product A
+1777,West,18-25,2024-03-15 00:00:00,What matters most?,Product A
+1778,North,36-50,2024-03-15 01:00:00,What matters most?,Product B
+1779,South,18-25,2024-03-15 02:00:00,What matters most?,Product A
+1780,South,50+,2024-03-15 03:00:00,What matters most?,Product C
+1781,West,50+,2024-03-15 04:00:00,What matters most?,Product A
+1782,South,36-50,2024-03-15 05:00:00,What matters most?,Product A
+1783,South,50+,2024-03-15 06:00:00,What matters most?,Price
+1784,West,50+,2024-03-15 07:00:00,What matters most?,Brand
+1785,North,26-35,2024-03-15 08:00:00,What matters most?,Product C
+1786,South,26-35,2024-03-15 09:00:00,What matters most?,Product C
+1787,South,36-50,2024-03-15 10:00:00,What matters most?,Quality
+1788,South,18-25,2024-03-15 11:00:00,What matters most?,Brand
+1789,East,26-35,2024-03-15 12:00:00,What matters most?,Price
+1790,West,18-25,2024-03-15 13:00:00,What matters most?,Brand
+1791,East,50+,2024-03-15 14:00:00,What matters most?,Product C
+1792,West,26-35,2024-03-15 15:00:00,What matters most?,Product B
+1793,North,36-50,2024-03-15 16:00:00,What matters most?,Product B
+1794,North,36-50,2024-03-15 17:00:00,What matters most?,Product B
+1795,South,36-50,2024-03-15 18:00:00,What matters most?,Price
+1796,West,26-35,2024-03-15 19:00:00,What matters most?,Quality
+1797,North,18-25,2024-03-15 20:00:00,What matters most?,Brand
+1798,West,50+,2024-03-15 21:00:00,What matters most?,Product B
+1799,North,18-25,2024-03-15 22:00:00,What matters most?,Product A
+1800,East,18-25,2024-03-15 23:00:00,What matters most?,Brand
+1801,North,50+,2024-03-16 00:00:00,What matters most?,Product B
+1802,East,50+,2024-03-16 01:00:00,What matters most?,Product A
+1803,North,26-35,2024-03-16 02:00:00,What matters most?,Brand
+1804,South,26-35,2024-03-16 03:00:00,What matters most?,Brand
+1805,East,26-35,2024-03-16 04:00:00,What matters most?,Product A
+1806,North,26-35,2024-03-16 05:00:00,What matters most?,Product B
+1807,South,26-35,2024-03-16 06:00:00,What matters most?,Price
+1808,East,50+,2024-03-16 07:00:00,What matters most?,Product A
+1809,South,18-25,2024-03-16 08:00:00,What matters most?,Brand
+1810,West,26-35,2024-03-16 09:00:00,What matters most?,Product A
+1811,West,26-35,2024-03-16 10:00:00,What matters most?,Brand
+1812,East,18-25,2024-03-16 11:00:00,What matters most?,Quality
+1813,North,26-35,2024-03-16 12:00:00,What matters most?,Price
+1814,East,18-25,2024-03-16 13:00:00,What matters most?,Brand
+1815,South,18-25,2024-03-16 14:00:00,What matters most?,Brand
+1816,North,50+,2024-03-16 15:00:00,What matters most?,Quality
+1817,West,36-50,2024-03-16 16:00:00,What matters most?,Product A
+1818,North,50+,2024-03-16 17:00:00,What matters most?,Price
+1819,West,36-50,2024-03-16 18:00:00,What matters most?,Product B
+1820,North,36-50,2024-03-16 19:00:00,What matters most?,Product C
+1821,North,36-50,2024-03-16 20:00:00,What matters most?,Product B
+1822,North,26-35,2024-03-16 21:00:00,What matters most?,Product A
+1823,South,50+,2024-03-16 22:00:00,What matters most?,Product C
+1824,South,36-50,2024-03-16 23:00:00,What matters most?,Quality
+1825,East,18-25,2024-03-17 00:00:00,What matters most?,Product A
+1826,East,26-35,2024-03-17 01:00:00,What matters most?,Quality
+1827,West,50+,2024-03-17 02:00:00,What matters most?,Quality
+1828,South,36-50,2024-03-17 03:00:00,What matters most?,Price
+1829,West,18-25,2024-03-17 04:00:00,What matters most?,Product A
+1830,East,50+,2024-03-17 05:00:00,What matters most?,Product B
+1831,West,50+,2024-03-17 06:00:00,What matters most?,Product B
+1832,East,26-35,2024-03-17 07:00:00,What matters most?,Price
+1833,South,50+,2024-03-17 08:00:00,What matters most?,Product C
+1834,North,26-35,2024-03-17 09:00:00,What matters most?,Brand
+1835,South,36-50,2024-03-17 10:00:00,What matters most?,Product B
+1836,West,26-35,2024-03-17 11:00:00,What matters most?,Brand
+1837,West,18-25,2024-03-17 12:00:00,What matters most?,Quality
+1838,South,26-35,2024-03-17 13:00:00,What matters most?,Price
+1839,South,18-25,2024-03-17 14:00:00,What matters most?,Brand
+1840,East,26-35,2024-03-17 15:00:00,What matters most?,Product B
+1841,West,50+,2024-03-17 16:00:00,What matters most?,Quality
+1842,West,36-50,2024-03-17 17:00:00,What matters most?,Price
+1843,South,18-25,2024-03-17 18:00:00,What matters most?,Quality
+1844,North,26-35,2024-03-17 19:00:00,What matters most?,Brand
+1845,West,26-35,2024-03-17 20:00:00,What matters most?,Product C
+1846,North,26-35,2024-03-17 21:00:00,What matters most?,Price
+1847,South,50+,2024-03-17 22:00:00,What matters most?,Product C
+1848,South,50+,2024-03-17 23:00:00,What matters most?,Price
+1849,East,18-25,2024-03-18 00:00:00,What matters most?,Product A
+1850,West,18-25,2024-03-18 01:00:00,What matters most?,Quality
+1851,North,50+,2024-03-18 02:00:00,What matters most?,Product B
+1852,East,18-25,2024-03-18 03:00:00,What matters most?,Product A
+1853,West,36-50,2024-03-18 04:00:00,What matters most?,Product A
+1854,East,36-50,2024-03-18 05:00:00,What matters most?,Product B
+1855,South,50+,2024-03-18 06:00:00,What matters most?,Price
+1856,West,18-25,2024-03-18 07:00:00,What matters most?,Quality
+1857,East,26-35,2024-03-18 08:00:00,What matters most?,Quality
+1858,East,36-50,2024-03-18 09:00:00,What matters most?,Product B
+1859,North,50+,2024-03-18 10:00:00,What matters most?,Product C
+1860,East,18-25,2024-03-18 11:00:00,What matters most?,Quality
+1861,West,50+,2024-03-18 12:00:00,What matters most?,Quality
+1862,West,26-35,2024-03-18 13:00:00,What matters most?,Product C
+1863,North,36-50,2024-03-18 14:00:00,What matters most?,Product C
+1864,West,50+,2024-03-18 15:00:00,What matters most?,Product C
+1865,South,50+,2024-03-18 16:00:00,What matters most?,Price
+1866,West,50+,2024-03-18 17:00:00,What matters most?,Product C
+1867,West,26-35,2024-03-18 18:00:00,What matters most?,Price
+1868,East,50+,2024-03-18 19:00:00,What matters most?,Product C
+1869,East,26-35,2024-03-18 20:00:00,What matters most?,Brand
+1870,West,26-35,2024-03-18 21:00:00,What matters most?,Quality
+1871,North,26-35,2024-03-18 22:00:00,What matters most?,Brand
+1872,East,36-50,2024-03-18 23:00:00,What matters most?,Product C
+1873,North,36-50,2024-03-19 00:00:00,What matters most?,Quality
+1874,West,50+,2024-03-19 01:00:00,What matters most?,Quality
+1875,West,50+,2024-03-19 02:00:00,What matters most?,Product A
+1876,South,36-50,2024-03-19 03:00:00,What matters most?,Brand
+1877,East,18-25,2024-03-19 04:00:00,What matters most?,Brand
+1878,West,36-50,2024-03-19 05:00:00,What matters most?,Quality
+1879,South,26-35,2024-03-19 06:00:00,What matters most?,Price
+1880,East,36-50,2024-03-19 07:00:00,What matters most?,Quality
+1881,West,26-35,2024-03-19 08:00:00,What matters most?,Product A
+1882,West,50+,2024-03-19 09:00:00,What matters most?,Brand
+1883,East,18-25,2024-03-19 10:00:00,What matters most?,Quality
+1884,East,50+,2024-03-19 11:00:00,What matters most?,Product C
+1885,East,26-35,2024-03-19 12:00:00,What matters most?,Brand
+1886,West,26-35,2024-03-19 13:00:00,What matters most?,Product C
+1887,West,26-35,2024-03-19 14:00:00,What matters most?,Product C
+1888,South,18-25,2024-03-19 15:00:00,What matters most?,Brand
+1889,North,36-50,2024-03-19 16:00:00,What matters most?,Brand
+1890,East,50+,2024-03-19 17:00:00,What matters most?,Product B
+1891,West,50+,2024-03-19 18:00:00,What matters most?,Price
+1892,West,36-50,2024-03-19 19:00:00,What matters most?,Price
+1893,East,50+,2024-03-19 20:00:00,What matters most?,Product C
+1894,North,18-25,2024-03-19 21:00:00,What matters most?,Brand
+1895,East,50+,2024-03-19 22:00:00,What matters most?,Brand
+1896,North,26-35,2024-03-19 23:00:00,What matters most?,Brand
+1897,West,36-50,2024-03-20 00:00:00,What matters most?,Quality
+1898,North,18-25,2024-03-20 01:00:00,What matters most?,Brand
+1899,South,36-50,2024-03-20 02:00:00,What matters most?,Price
+1900,West,18-25,2024-03-20 03:00:00,What matters most?,Brand
+1901,South,26-35,2024-03-20 04:00:00,What matters most?,Quality
+1902,East,36-50,2024-03-20 05:00:00,What matters most?,Quality
+1903,East,50+,2024-03-20 06:00:00,What matters most?,Brand
+1904,East,18-25,2024-03-20 07:00:00,What matters most?,Quality
+1905,North,36-50,2024-03-20 08:00:00,What matters most?,Product C
+1906,West,50+,2024-03-20 09:00:00,What matters most?,Price
+1907,East,36-50,2024-03-20 10:00:00,What matters most?,Quality
+1908,East,36-50,2024-03-20 11:00:00,What matters most?,Product B
+1909,West,36-50,2024-03-20 12:00:00,What matters most?,Product B
+1910,East,18-25,2024-03-20 13:00:00,What matters most?,Product A
+1911,South,50+,2024-03-20 14:00:00,What matters most?,Product B
+1912,West,26-35,2024-03-20 15:00:00,What matters most?,Product B
+1913,West,18-25,2024-03-20 16:00:00,What matters most?,Product A
+1914,West,18-25,2024-03-20 17:00:00,What matters most?,Product A
+1915,South,18-25,2024-03-20 18:00:00,What matters most?,Quality
+1916,West,26-35,2024-03-20 19:00:00,What matters most?,Product B
+1917,South,50+,2024-03-20 20:00:00,What matters most?,Product B
+1918,West,50+,2024-03-20 21:00:00,What matters most?,Quality
+1919,North,50+,2024-03-20 22:00:00,What matters most?,Price
+1920,East,36-50,2024-03-20 23:00:00,What matters most?,Brand
+1921,North,36-50,2024-03-21 00:00:00,What matters most?,Quality
+1922,East,36-50,2024-03-21 01:00:00,What matters most?,Price
+1923,South,26-35,2024-03-21 02:00:00,What matters most?,Product B
+1924,North,36-50,2024-03-21 03:00:00,What matters most?,Price
+1925,West,26-35,2024-03-21 04:00:00,What matters most?,Price
+1926,East,50+,2024-03-21 05:00:00,What matters most?,Product C
+1927,East,36-50,2024-03-21 06:00:00,What matters most?,Price
+1928,North,36-50,2024-03-21 07:00:00,What matters most?,Brand
+1929,South,18-25,2024-03-21 08:00:00,What matters most?,Brand
+1930,North,26-35,2024-03-21 09:00:00,What matters most?,Brand
+1931,South,50+,2024-03-21 10:00:00,What matters most?,Product B
+1932,South,18-25,2024-03-21 11:00:00,What matters most?,Product A
+1933,East,18-25,2024-03-21 12:00:00,What matters most?,Quality
+1934,North,50+,2024-03-21 13:00:00,What matters most?,Product B
+1935,North,18-25,2024-03-21 14:00:00,What matters most?,Brand
+1936,South,26-35,2024-03-21 15:00:00,What matters most?,Quality
+1937,North,26-35,2024-03-21 16:00:00,What matters most?,Product A
+1938,West,36-50,2024-03-21 17:00:00,What matters most?,Price
+1939,West,18-25,2024-03-21 18:00:00,What matters most?,Product A
+1940,North,36-50,2024-03-21 19:00:00,What matters most?,Product A
+1941,North,18-25,2024-03-21 20:00:00,What matters most?,Brand
+1942,South,26-35,2024-03-21 21:00:00,What matters most?,Price
+1943,West,26-35,2024-03-21 22:00:00,What matters most?,Product B
+1944,West,26-35,2024-03-21 23:00:00,What matters most?,Price
+1945,East,18-25,2024-03-22 00:00:00,What matters most?,Product A
+1946,South,26-35,2024-03-22 01:00:00,What matters most?,Price
+1947,East,18-25,2024-03-22 02:00:00,What matters most?,Product A
+1948,West,36-50,2024-03-22 03:00:00,What matters most?,Product A
+1949,South,18-25,2024-03-22 04:00:00,What matters most?,Product A
+1950,North,36-50,2024-03-22 05:00:00,What matters most?,Product C
+1951,South,18-25,2024-03-22 06:00:00,What matters most?,Brand
+1952,North,36-50,2024-03-22 07:00:00,What matters most?,Product C
+1953,North,26-35,2024-03-22 08:00:00,What matters most?,Product B
+1954,South,36-50,2024-03-22 09:00:00,What matters most?,Brand
+1955,North,26-35,2024-03-22 10:00:00,What matters most?,Brand
+1956,East,26-35,2024-03-22 11:00:00,What matters most?,Quality
+1957,West,36-50,2024-03-22 12:00:00,What matters most?,Price
+1958,North,18-25,2024-03-22 13:00:00,What matters most?,Quality
+1959,East,18-25,2024-03-22 14:00:00,What matters most?,Brand
+1960,North,50+,2024-03-22 15:00:00,What matters most?,Brand
+1961,West,18-25,2024-03-22 16:00:00,What matters most?,Product A
+1962,East,50+,2024-03-22 17:00:00,What matters most?,Product C
+1963,West,18-25,2024-03-22 18:00:00,What matters most?,Brand
+1964,West,18-25,2024-03-22 19:00:00,What matters most?,Quality
+1965,East,26-35,2024-03-22 20:00:00,What matters most?,Quality
+1966,East,50+,2024-03-22 21:00:00,What matters most?,Brand
+1967,East,18-25,2024-03-22 22:00:00,What matters most?,Brand
+1968,South,50+,2024-03-22 23:00:00,What matters most?,Product C
+1969,East,26-35,2024-03-23 00:00:00,What matters most?,Product C
+1970,East,26-35,2024-03-23 01:00:00,What matters most?,Product A
+1971,East,50+,2024-03-23 02:00:00,What matters most?,Price
+1972,East,26-35,2024-03-23 03:00:00,What matters most?,Product A
+1973,North,36-50,2024-03-23 04:00:00,What matters most?,Product A
+1974,South,36-50,2024-03-23 05:00:00,What matters most?,Product A
+1975,West,26-35,2024-03-23 06:00:00,What matters most?,Price
+1976,East,36-50,2024-03-23 07:00:00,What matters most?,Price
+1977,North,18-25,2024-03-23 08:00:00,What matters most?,Quality
+1978,North,50+,2024-03-23 09:00:00,What matters most?,Quality
+1979,North,18-25,2024-03-23 10:00:00,What matters most?,Quality
+1980,West,50+,2024-03-23 11:00:00,What matters most?,Product B
+1981,East,26-35,2024-03-23 12:00:00,What matters most?,Product B
+1982,South,18-25,2024-03-23 13:00:00,What matters most?,Brand
+1983,South,26-35,2024-03-23 14:00:00,What matters most?,Product A
+1984,North,26-35,2024-03-23 15:00:00,What matters most?,Product B
+1985,West,50+,2024-03-23 16:00:00,What matters most?,Brand
+1986,West,50+,2024-03-23 17:00:00,What matters most?,Quality
+1987,West,50+,2024-03-23 18:00:00,What matters most?,Product B
+1988,South,18-25,2024-03-23 19:00:00,What matters most?,Product A
+1989,North,36-50,2024-03-23 20:00:00,What matters most?,Brand
+1990,East,50+,2024-03-23 21:00:00,What matters most?,Brand
+1991,South,50+,2024-03-23 22:00:00,What matters most?,Product C
+1992,North,18-25,2024-03-23 23:00:00,What matters most?,Quality
+1993,North,50+,2024-03-24 00:00:00,What matters most?,Brand
+1994,East,18-25,2024-03-24 01:00:00,What matters most?,Brand
+1995,East,26-35,2024-03-24 02:00:00,What matters most?,Product A
+1996,East,50+,2024-03-24 03:00:00,What matters most?,Brand
+1997,West,50+,2024-03-24 04:00:00,What matters most?,Product A
+1998,East,26-35,2024-03-24 05:00:00,What matters most?,Product A
+1999,North,26-35,2024-03-24 06:00:00,What matters most?,Brand
+2000,East,26-35,2024-03-24 07:00:00,What matters most?,Quality
