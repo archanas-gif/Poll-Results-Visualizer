@@ -83,11 +83,11 @@ streamlit run app.py
 ---
 
 📊 Dashboard Screenshots
-![Dashboard 1](images/screenshot-1.png)
-![Dashboard 2](images/screenshot-2.png)
+![Dashboard 1](images/Screenshot-1.png)
+![Dashboard 2](images/Screenshot-2.png)
 ![Dashboard 3](images/screenshot-3.png)
-![Dashboard 4](images/screenshot-4.png)
-![Dashboard 5](images/screenshot-5.png)
+![Dashboard 4](images/Screenshot-4.png)
+![Dashboard 5](images/Screenshot-5.png)
 
 
 ---
